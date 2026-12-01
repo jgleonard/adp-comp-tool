@@ -4,8 +4,8 @@
     "name": "Jahmyr Gibbs",
     "position": "RB",
     "team": "DET",
-    "adp": 1.57,
-    "drafts": 14,
+    "adp": 1.62,
+    "drafts": 13,
     "minPick": 1,
     "maxPick": 4
   },
@@ -14,8 +14,8 @@
     "name": "Josh Allen",
     "position": "QB",
     "team": "BUF",
-    "adp": 4.12,
-    "drafts": 16,
+    "adp": 3.93,
+    "drafts": 15,
     "minPick": 1,
     "maxPick": 8
   },
@@ -24,38 +24,38 @@
     "name": "Jaxon Smith-Njigba",
     "position": "WR",
     "team": "SEA",
-    "adp": 4.94,
-    "drafts": 16,
+    "adp": 4.73,
+    "drafts": 15,
     "minPick": 1,
     "maxPick": 15
-  },
-  {
-    "id": "16161",
-    "name": "Bijan Robinson",
-    "position": "RB",
-    "team": "ATL",
-    "adp": 5.47,
-    "drafts": 15,
-    "minPick": 2,
-    "maxPick": 11
   },
   {
     "id": "15281",
     "name": "Ja'Marr Chase",
     "position": "WR",
     "team": "CIN",
-    "adp": 5.73,
-    "drafts": 15,
+    "adp": 5.5,
+    "drafts": 14,
     "minPick": 2,
     "maxPick": 9
+  },
+  {
+    "id": "16161",
+    "name": "Bijan Robinson",
+    "position": "RB",
+    "team": "ATL",
+    "adp": 5.71,
+    "drafts": 14,
+    "minPick": 2,
+    "maxPick": 11
   },
   {
     "id": "13130",
     "name": "Christian McCaffrey",
     "position": "RB",
     "team": "SF",
-    "adp": 7.67,
-    "drafts": 15,
+    "adp": 7.79,
+    "drafts": 14,
     "minPick": 1,
     "maxPick": 17
   },
@@ -64,8 +64,8 @@
     "name": "Kenneth Walker III",
     "position": "RB",
     "team": "KC",
-    "adp": 9.88,
-    "drafts": 17,
+    "adp": 10.25,
+    "drafts": 16,
     "minPick": 1,
     "maxPick": 67
   },
@@ -74,8 +74,8 @@
     "name": "James Cook",
     "position": "RB",
     "team": "BUF",
-    "adp": 10.18,
-    "drafts": 17,
+    "adp": 10.5,
+    "drafts": 16,
     "minPick": 5,
     "maxPick": 21
   },
@@ -84,8 +84,8 @@
     "name": "Amon-Ra St. Brown",
     "position": "WR",
     "team": "DET",
-    "adp": 11.41,
-    "drafts": 17,
+    "adp": 11.31,
+    "drafts": 16,
     "minPick": 6,
     "maxPick": 19
   },
@@ -94,8 +94,8 @@
     "name": "CeeDee Lamb",
     "position": "WR",
     "team": "DAL",
-    "adp": 12.53,
-    "drafts": 17,
+    "adp": 12.44,
+    "drafts": 16,
     "minPick": 5,
     "maxPick": 23
   },
@@ -104,8 +104,8 @@
     "name": "Joe Burrow",
     "position": "QB",
     "team": "CIN",
-    "adp": 16.94,
-    "drafts": 16,
+    "adp": 17,
+    "drafts": 15,
     "minPick": 1,
     "maxPick": 53
   },
@@ -114,98 +114,98 @@
     "name": "Brock Bowers",
     "position": "TE",
     "team": "LV",
-    "adp": 21.12,
-    "drafts": 16,
+    "adp": 21.53,
+    "drafts": 15,
     "minPick": 11,
     "maxPick": 38
-  },
-  {
-    "id": "14802",
-    "name": "Jonathan Taylor",
-    "position": "RB",
-    "team": "IND",
-    "adp": 22.13,
-    "drafts": 15,
-    "minPick": 3,
-    "maxPick": 109
-  },
-  {
-    "id": "12626",
-    "name": "Derrick Henry",
-    "position": "RB",
-    "team": "BAL",
-    "adp": 23.73,
-    "drafts": 15,
-    "minPick": 10,
-    "maxPick": 61
   },
   {
     "id": "14835",
     "name": "Tee Higgins",
     "position": "WR",
     "team": "CIN",
-    "adp": 23.76,
-    "drafts": 17,
+    "adp": 23.12,
+    "drafts": 16,
     "minPick": 10,
     "maxPick": 53
+  },
+  {
+    "id": "14802",
+    "name": "Jonathan Taylor",
+    "position": "RB",
+    "team": "IND",
+    "adp": 23.5,
+    "drafts": 14,
+    "minPick": 5,
+    "maxPick": 109
   },
   {
     "id": "16598",
     "name": "Bucky Irving",
     "position": "RB",
     "team": "TB",
-    "adp": 24.06,
-    "drafts": 16,
+    "adp": 24,
+    "drafts": 15,
     "minPick": 13,
     "maxPick": 62
   },
   {
-    "id": "16181",
-    "name": "Chase Brown",
+    "id": "12626",
+    "name": "Derrick Henry",
     "position": "RB",
-    "team": "CIN",
-    "adp": 25.4,
-    "drafts": 15,
-    "minPick": 11,
-    "maxPick": 78
+    "team": "BAL",
+    "adp": 24.71,
+    "drafts": 14,
+    "minPick": 12,
+    "maxPick": 61
   },
   {
     "id": "15256",
     "name": "Javonte Williams",
     "position": "RB",
     "team": "DAL",
-    "adp": 25.88,
-    "drafts": 16,
+    "adp": 26.2,
+    "drafts": 15,
     "minPick": 13,
     "maxPick": 48
   },
   {
-    "id": "15794",
-    "name": "Trey McBride",
-    "position": "TE",
-    "team": "ARI",
-    "adp": 26.6,
-    "drafts": 15,
-    "minPick": 11,
-    "maxPick": 59
+    "id": "16181",
+    "name": "Chase Brown",
+    "position": "RB",
+    "team": "CIN",
+    "adp": 26.43,
+    "drafts": 14,
+    "minPick": 12,
+    "maxPick": 78
   },
   {
     "id": "14836",
     "name": "Justin Jefferson",
     "position": "WR",
     "team": "MIN",
-    "adp": 26.93,
-    "drafts": 15,
+    "adp": 26.5,
+    "drafts": 14,
     "minPick": 11,
     "maxPick": 61
+  },
+  {
+    "id": "15794",
+    "name": "Trey McBride",
+    "position": "TE",
+    "team": "ARI",
+    "adp": 26.79,
+    "drafts": 14,
+    "minPick": 11,
+    "maxPick": 59
   },
   {
     "id": "15710",
     "name": "Kyren Williams",
     "position": "RB",
     "team": "LAR",
-    "adp": 27.59,
-    "drafts": 17,
+    "adp": 28.12,
+    "drafts": 16,
     "minPick": 13,
     "maxPick": 83
   },
@@ -214,8 +214,8 @@
     "name": "Malik Nabers",
     "position": "WR",
     "team": "NYG",
-    "adp": 28.94,
-    "drafts": 16,
+    "adp": 29.53,
+    "drafts": 15,
     "minPick": 11,
     "maxPick": 68
   },
@@ -224,8 +224,8 @@
     "name": "D'Andre Swift",
     "position": "RB",
     "team": "CHI",
-    "adp": 31.65,
-    "drafts": 17,
+    "adp": 32.19,
+    "drafts": 16,
     "minPick": 10,
     "maxPick": 97
   },
@@ -234,8 +234,8 @@
     "name": "Chris Olave",
     "position": "WR",
     "team": "NO",
-    "adp": 32.47,
-    "drafts": 15,
+    "adp": 33.5,
+    "drafts": 14,
     "minPick": 15,
     "maxPick": 69
   },
@@ -244,8 +244,8 @@
     "name": "Nico Collins",
     "position": "WR",
     "team": "HOU",
-    "adp": 34.81,
-    "drafts": 16,
+    "adp": 35,
+    "drafts": 15,
     "minPick": 19,
     "maxPick": 62
   },
@@ -254,108 +254,108 @@
     "name": "Christian Watson",
     "position": "WR",
     "team": "GB",
-    "adp": 36.94,
-    "drafts": 16,
+    "adp": 36.6,
+    "drafts": 15,
     "minPick": 12,
     "maxPick": 105
-  },
-  {
-    "id": "17052",
-    "name": "Bhayshul Tuten",
-    "position": "RB",
-    "team": "JAC",
-    "adp": 37.75,
-    "drafts": 16,
-    "minPick": 15,
-    "maxPick": 114
   },
   {
     "id": "15237",
     "name": "Trevor Lawrence",
     "position": "QB",
     "team": "JAC",
-    "adp": 37.81,
-    "drafts": 16,
+    "adp": 38.53,
+    "drafts": 15,
     "minPick": 9,
     "maxPick": 104
   },
   {
-    "id": "15698",
-    "name": "Brock Purdy",
-    "position": "QB",
-    "team": "SF",
-    "adp": 39.31,
-    "drafts": 16,
-    "minPick": 4,
-    "maxPick": 153
+    "id": "17052",
+    "name": "Bhayshul Tuten",
+    "position": "RB",
+    "team": "JAC",
+    "adp": 39.13,
+    "drafts": 15,
+    "minPick": 15,
+    "maxPick": 114
   },
   {
     "id": "16192",
     "name": "Parker Washington",
     "position": "WR",
     "team": "JAC",
-    "adp": 39.44,
-    "drafts": 16,
+    "adp": 39.67,
+    "drafts": 15,
     "minPick": 10,
     "maxPick": 110
+  },
+  {
+    "id": "15698",
+    "name": "Brock Purdy",
+    "position": "QB",
+    "team": "SF",
+    "adp": 40.07,
+    "drafts": 15,
+    "minPick": 4,
+    "maxPick": 153
   },
   {
     "id": "15751",
     "name": "Drake London",
     "position": "WR",
     "team": "ATL",
-    "adp": 40.88,
-    "drafts": 16,
+    "adp": 41.27,
+    "drafts": 15,
     "minPick": 18,
     "maxPick": 89
-  },
-  {
-    "id": "16211",
-    "name": "Puka Nacua",
-    "position": "WR",
-    "team": "LAR",
-    "adp": 40.93,
-    "drafts": 15,
-    "minPick": 4,
-    "maxPick": 180
   },
   {
     "id": "17075",
     "name": "Matthew Golden",
     "position": "WR",
     "team": "GB",
-    "adp": 41.27,
-    "drafts": 15,
+    "adp": 41.57,
+    "drafts": 14,
     "minPick": 19,
     "maxPick": 88
-  },
-  {
-    "id": "16194",
-    "name": "Rashee Rice",
-    "position": "WR",
-    "team": "KC",
-    "adp": 42.73,
-    "drafts": 15,
-    "minPick": 9,
-    "maxPick": 128
   },
   {
     "id": "16579",
     "name": "Caleb Williams",
     "position": "QB",
     "team": "CHI",
-    "adp": 43.19,
-    "drafts": 16,
+    "adp": 42.33,
+    "drafts": 15,
     "minPick": 21,
     "maxPick": 77
+  },
+  {
+    "id": "16194",
+    "name": "Rashee Rice",
+    "position": "WR",
+    "team": "KC",
+    "adp": 42.36,
+    "drafts": 14,
+    "minPick": 9,
+    "maxPick": 128
+  },
+  {
+    "id": "16211",
+    "name": "Puka Nacua",
+    "position": "WR",
+    "team": "LAR",
+    "adp": 43,
+    "drafts": 14,
+    "minPick": 4,
+    "maxPick": 180
   },
   {
     "id": "13299",
     "name": "George Kittle",
     "position": "TE",
     "team": "SF",
-    "adp": 43.44,
-    "drafts": 16,
+    "adp": 43.73,
+    "drafts": 15,
     "minPick": 14,
     "maxPick": 152
   },
@@ -364,38 +364,38 @@
     "name": "Drake Maye",
     "position": "QB",
     "team": "NE",
-    "adp": 43.47,
-    "drafts": 15,
-    "minPick": 12,
-    "maxPick": 115
-  },
-  {
-    "id": "15742",
-    "name": "Jaylen Warren",
-    "position": "RB",
-    "team": "PIT",
     "adp": 44.43,
     "drafts": 14,
-    "minPick": 11,
-    "maxPick": 127
+    "minPick": 12,
+    "maxPick": 115
   },
   {
     "id": "12611",
     "name": "Jared Goff",
     "position": "QB",
     "team": "DET",
-    "adp": 44.47,
-    "drafts": 17,
+    "adp": 45.44,
+    "drafts": 16,
     "minPick": 5,
     "maxPick": 147
+  },
+  {
+    "id": "15742",
+    "name": "Jaylen Warren",
+    "position": "RB",
+    "team": "PIT",
+    "adp": 45.46,
+    "drafts": 13,
+    "minPick": 11,
+    "maxPick": 127
   },
   {
     "id": "15261",
     "name": "Chuba Hubbard",
     "position": "RB",
     "team": "CAR",
-    "adp": 45.6,
-    "drafts": 15,
+    "adp": 47.29,
+    "drafts": 14,
     "minPick": 18,
     "maxPick": 146
   },
@@ -404,8 +404,8 @@
     "name": "Tetairoa McMillan",
     "position": "WR",
     "team": "CAR",
-    "adp": 48.06,
-    "drafts": 17,
+    "adp": 48.38,
+    "drafts": 16,
     "minPick": 29,
     "maxPick": 99
   },
@@ -414,118 +414,128 @@
     "name": "Zay Flowers",
     "position": "WR",
     "team": "BAL",
-    "adp": 50.14,
-    "drafts": 14,
+    "adp": 48.77,
+    "drafts": 13,
     "minPick": 21,
     "maxPick": 104
-  },
-  {
-    "id": "15798",
-    "name": "Isaiah Likely",
-    "position": "TE",
-    "team": "NYG",
-    "adp": 50.27,
-    "drafts": 15,
-    "minPick": 19,
-    "maxPick": 120
   },
   {
     "id": "13604",
     "name": "Saquon Barkley",
     "position": "RB",
     "team": "PHI",
-    "adp": 50.46,
-    "drafts": 13,
+    "adp": 50.5,
+    "drafts": 12,
     "minPick": 13,
     "maxPick": 76
   },
   {
-    "id": "15756",
-    "name": "Jameson Williams",
-    "position": "WR",
-    "team": "DET",
-    "adp": 50.82,
-    "drafts": 17,
-    "minPick": 21,
-    "maxPick": 123
+    "id": "15798",
+    "name": "Isaiah Likely",
+    "position": "TE",
+    "team": "NYG",
+    "adp": 50.71,
+    "drafts": 14,
+    "minPick": 19,
+    "maxPick": 120
   },
   {
     "id": "17042",
     "name": "Ashton Jeanty",
     "position": "RB",
     "team": "LV",
-    "adp": 51.27,
-    "drafts": 15,
+    "adp": 50.79,
+    "drafts": 14,
     "minPick": 19,
     "maxPick": 139
+  },
+  {
+    "id": "15756",
+    "name": "Jameson Williams",
+    "position": "WR",
+    "team": "DET",
+    "adp": 51.62,
+    "drafts": 16,
+    "minPick": 21,
+    "maxPick": 123
   },
   {
     "id": "15753",
     "name": "Garrett Wilson",
     "position": "WR",
     "team": "NYJ",
-    "adp": 52.93,
-    "drafts": 14,
+    "adp": 53.23,
+    "drafts": 13,
     "minPick": 24,
     "maxPick": 78
-  },
-  {
-    "id": "17059",
-    "name": "Ollie Gordon II",
-    "position": "RB",
-    "team": "MIA",
-    "adp": 53.07,
-    "drafts": 15,
-    "minPick": 26,
-    "maxPick": 134
   },
   {
     "id": "17104",
     "name": "Colston Loveland",
     "position": "TE",
     "team": "CHI",
-    "adp": 53.81,
-    "drafts": 16,
+    "adp": 53.93,
+    "drafts": 15,
     "minPick": 37,
     "maxPick": 98
-  },
-  {
-    "id": "15762",
-    "name": "George Pickens",
-    "position": "WR",
-    "team": "DAL",
-    "adp": 54.36,
-    "drafts": 14,
-    "minPick": 29,
-    "maxPick": 117
   },
   {
     "id": "17477",
     "name": "Jonah Coleman",
     "position": "RB",
     "team": "DEN",
-    "adp": 54.39,
-    "drafts": 18,
+    "adp": 54.06,
+    "drafts": 17,
     "minPick": 9,
     "maxPick": 120
+  },
+  {
+    "id": "15762",
+    "name": "George Pickens",
+    "position": "WR",
+    "team": "DAL",
+    "adp": 54.31,
+    "drafts": 13,
+    "minPick": 29,
+    "maxPick": 117
+  },
+  {
+    "id": "17059",
+    "name": "Ollie Gordon II",
+    "position": "RB",
+    "team": "MIA",
+    "adp": 55,
+    "drafts": 14,
+    "minPick": 29,
+    "maxPick": 134
   },
   {
     "id": "17070",
     "name": "Luther Burden",
     "position": "WR",
     "team": "CHI",
-    "adp": 55.53,
-    "drafts": 17,
+    "adp": 56.06,
+    "drafts": 16,
     "minPick": 31,
     "maxPick": 116
+  },
+  {
+    "id": "15708",
+    "name": "Breece Hall",
+    "position": "RB",
+    "team": "NYJ",
+    "adp": 56.62,
+    "drafts": 13,
+    "minPick": 24,
+    "maxPick": 97
   },
   {
     "id": "16581",
     "name": "Jayden Daniels",
     "position": "QB",
     "team": "WAS",
-    "adp": 59.62,
-    "drafts": 13,
+    "adp": 58.25,
+    "drafts": 12,
     "minPick": 5,
     "maxPick": 135
   },
@@ -534,30 +544,10 @@
     "name": "Jordan Love",
     "position": "QB",
     "team": "GB",
-    "adp": 59.75,
-    "drafts": 16,
+    "adp": 59.6,
+    "drafts": 15,
     "minPick": 14,
     "maxPick": 172
-  },
-  {
-    "id": "14085",
-    "name": "Tony Pollard",
-    "position": "RB",
-    "team": "TEN",
-    "adp": 60.4,
-    "drafts": 15,
-    "minPick": 27,
-    "maxPick": 142
-  },
-  {
-    "id": "15708",
-    "name": "Breece Hall",
-    "position": "RB",
-    "team": "NYJ",
-    "adp": 61,
-    "drafts": 14,
-    "minPick": 24,
-    "maxPick": 118
   },
   {
     "id": "10700",
@@ -570,12 +560,32 @@
     "maxPick": 112
   },
   {
+    "id": "14085",
+    "name": "Tony Pollard",
+    "position": "RB",
+    "team": "TEN",
+    "adp": 61.86,
+    "drafts": 14,
+    "minPick": 27,
+    "maxPick": 142
+  },
+  {
+    "id": "17039",
+    "name": "Tyler Shough",
+    "position": "QB",
+    "team": "NO",
+    "adp": 63.07,
+    "drafts": 14,
+    "minPick": 22,
+    "maxPick": 90
+  },
+  {
     "id": "17045",
     "name": "Cam Skattebo",
     "position": "RB",
     "team": "NYG",
-    "adp": 61.87,
-    "drafts": 15,
+    "adp": 63.07,
+    "drafts": 14,
     "minPick": 33,
     "maxPick": 126
   },
@@ -584,108 +594,98 @@
     "name": "Patrick Mahomes",
     "position": "QB",
     "team": "KC",
-    "adp": 63.33,
-    "drafts": 15,
+    "adp": 63.14,
+    "drafts": 14,
     "minPick": 8,
     "maxPick": 136
-  },
-  {
-    "id": "13635",
-    "name": "D.J. Moore",
-    "position": "WR",
-    "team": "BUF",
-    "adp": 63.88,
-    "drafts": 16,
-    "minPick": 42,
-    "maxPick": 98
-  },
-  {
-    "id": "17039",
-    "name": "Tyler Shough",
-    "position": "QB",
-    "team": "NO",
-    "adp": 64,
-    "drafts": 15,
-    "minPick": 22,
-    "maxPick": 90
   },
   {
     "id": "12620",
     "name": "Dak Prescott",
     "position": "QB",
     "team": "DAL",
-    "adp": 64.25,
-    "drafts": 16,
+    "adp": 63.67,
+    "drafts": 15,
     "minPick": 24,
     "maxPick": 137
-  },
-  {
-    "id": "16206",
-    "name": "Michael Wilson",
-    "position": "WR",
-    "team": "ARI",
-    "adp": 66,
-    "drafts": 5,
-    "minPick": 57,
-    "maxPick": 73
-  },
-  {
-    "id": "12186",
-    "name": "Stefon Diggs",
-    "position": "WR",
-    "team": "WAS",
-    "adp": 67.07,
-    "drafts": 15,
-    "minPick": 34,
-    "maxPick": 101
   },
   {
     "id": "14104",
     "name": "A.J. Brown",
     "position": "WR",
     "team": "NE",
-    "adp": 69.27,
-    "drafts": 11,
+    "adp": 63.8,
+    "drafts": 10,
     "minPick": 21,
-    "maxPick": 124
+    "maxPick": 95
+  },
+  {
+    "id": "13635",
+    "name": "D.J. Moore",
+    "position": "WR",
+    "team": "BUF",
+    "adp": 64.07,
+    "drafts": 15,
+    "minPick": 42,
+    "maxPick": 98
+  },
+  {
+    "id": "12186",
+    "name": "Stefon Diggs",
+    "position": "WR",
+    "team": "WAS",
+    "adp": 66.57,
+    "drafts": 14,
+    "minPick": 34,
+    "maxPick": 101
   },
   {
     "id": "11244",
     "name": "Travis Kelce",
     "position": "TE",
     "team": "KC",
-    "adp": 69.54,
-    "drafts": 13,
+    "adp": 71.5,
+    "drafts": 12,
     "minPick": 28,
     "maxPick": 115
-  },
-  {
-    "id": "11671",
-    "name": "Mike Evans",
-    "position": "WR",
-    "team": "SF",
-    "adp": 72.14,
-    "drafts": 14,
-    "minPick": 28,
-    "maxPick": 130
   },
   {
     "id": "16214",
     "name": "Sam LaPorta",
     "position": "TE",
     "team": "DET",
-    "adp": 72.4,
-    "drafts": 15,
+    "adp": 72.79,
+    "drafts": 14,
     "minPick": 46,
     "maxPick": 154
+  },
+  {
+    "id": "11671",
+    "name": "Mike Evans",
+    "position": "WR",
+    "team": "SF",
+    "adp": 73.62,
+    "drafts": 13,
+    "minPick": 28,
+    "maxPick": 130
+  },
+  {
+    "id": "15282",
+    "name": "DeVonta Smith",
+    "position": "WR",
+    "team": "PHI",
+    "adp": 73.78,
+    "drafts": 9,
+    "minPick": 38,
+    "maxPick": 104
   },
   {
     "id": "16150",
     "name": "C.J. Stroud",
     "position": "QB",
     "team": "HOU",
-    "adp": 74.43,
-    "drafts": 14,
+    "adp": 76,
+    "drafts": 13,
     "minPick": 40,
     "maxPick": 176
   },
@@ -710,72 +710,82 @@
     "maxPick": 150
   },
   {
-    "id": "15282",
-    "name": "DeVonta Smith",
-    "position": "WR",
-    "team": "PHI",
-    "adp": 78,
-    "drafts": 10,
-    "minPick": 38,
-    "maxPick": 116
-  },
-  {
     "id": "16148",
     "name": "Bryce Young",
     "position": "QB",
     "team": "CAR",
-    "adp": 78.25,
-    "drafts": 12,
+    "adp": 77.45,
+    "drafts": 11,
     "minPick": 51,
     "maxPick": 152
-  },
-  {
-    "id": "16169",
-    "name": "Zach Charbonnet",
-    "position": "RB",
-    "team": "SEA",
-    "adp": 79.33,
-    "drafts": 12,
-    "minPick": 31,
-    "maxPick": 172
-  },
-  {
-    "id": "9431",
-    "name": "Matthew Stafford",
-    "position": "QB",
-    "team": "LAR",
-    "adp": 80,
-    "drafts": 13,
-    "minPick": 37,
-    "maxPick": 130
-  },
-  {
-    "id": "16222",
-    "name": "Tucker Kraft",
-    "position": "TE",
-    "team": "GB",
-    "adp": 80.06,
-    "drafts": 16,
-    "minPick": 44,
-    "maxPick": 133
   },
   {
     "id": "15712",
     "name": "Tyler Allgeier",
     "position": "RB",
     "team": "ARI",
-    "adp": 81.17,
-    "drafts": 12,
+    "adp": 79.64,
+    "drafts": 11,
     "minPick": 45,
     "maxPick": 119
+  },
+  {
+    "id": "17051",
+    "name": "Quinshon Judkins",
+    "position": "RB",
+    "team": "CLE",
+    "adp": 79.77,
+    "drafts": 13,
+    "minPick": 46,
+    "maxPick": 156
+  },
+  {
+    "id": "9431",
+    "name": "Matthew Stafford",
+    "position": "QB",
+    "team": "LAR",
+    "adp": 80.08,
+    "drafts": 12,
+    "minPick": 37,
+    "maxPick": 130
+  },
+  {
+    "id": "16169",
+    "name": "Zach Charbonnet",
+    "position": "RB",
+    "team": "SEA",
+    "adp": 80.27,
+    "drafts": 11,
+    "minPick": 31,
+    "maxPick": 172
+  },
+  {
+    "id": "16222",
+    "name": "Tucker Kraft",
+    "position": "TE",
+    "team": "GB",
+    "adp": 81.07,
+    "drafts": 15,
+    "minPick": 44,
+    "maxPick": 133
+  },
+  {
+    "id": "17497",
+    "name": "Carnell Tate",
+    "position": "WR",
+    "team": "TEN",
+    "adp": 81.17,
+    "drafts": 12,
+    "minPick": 40,
+    "maxPick": 136
   },
   {
     "id": "13592",
     "name": "Sam Darnold",
     "position": "QB",
     "team": "SEA",
-    "adp": 81.29,
-    "drafts": 7,
+    "adp": 81.5,
+    "drafts": 6,
     "minPick": 51,
     "maxPick": 110
   },
@@ -784,28 +794,28 @@
     "name": "Rome Odunze",
     "position": "WR",
     "team": "CHI",
-    "adp": 81.43,
-    "drafts": 14,
+    "adp": 81.69,
+    "drafts": 13,
     "minPick": 40,
     "maxPick": 127
   },
   {
-    "id": "17051",
-    "name": "Quinshon Judkins",
-    "position": "RB",
-    "team": "CLE",
-    "adp": 81.5,
-    "drafts": 14,
-    "minPick": 46,
-    "maxPick": 156
+    "id": "14138",
+    "name": "T.J. Hockenson",
+    "position": "TE",
+    "team": "MIN",
+    "adp": 82.1,
+    "drafts": 10,
+    "minPick": 43,
+    "maxPick": 145
   },
   {
     "id": "15259",
     "name": "Rhamondre Stevenson",
     "position": "RB",
     "team": "NE",
-    "adp": 81.64,
-    "drafts": 14,
+    "adp": 83.08,
+    "drafts": 13,
     "minPick": 33,
     "maxPick": 157
   },
@@ -814,38 +824,18 @@
     "name": "Josh Jacobs",
     "position": "RB",
     "team": "GB",
-    "adp": 82,
-    "drafts": 13,
+    "adp": 83.5,
+    "drafts": 12,
     "minPick": 34,
     "maxPick": 164
-  },
-  {
-    "id": "14138",
-    "name": "T.J. Hockenson",
-    "position": "TE",
-    "team": "MIN",
-    "adp": 83,
-    "drafts": 11,
-    "minPick": 43,
-    "maxPick": 145
-  },
-  {
-    "id": "17497",
-    "name": "Carnell Tate",
-    "position": "WR",
-    "team": "TEN",
-    "adp": 83.23,
-    "drafts": 13,
-    "minPick": 40,
-    "maxPick": 136
   },
   {
     "id": "16593",
     "name": "Blake Corum",
     "position": "RB",
     "team": "LAR",
-    "adp": 83.93,
-    "drafts": 15,
+    "adp": 84.79,
+    "drafts": 14,
     "minPick": 23,
     "maxPick": 164
   },
@@ -854,8 +844,8 @@
     "name": "Dalton Kincaid",
     "position": "TE",
     "team": "BUF",
-    "adp": 85,
-    "drafts": 12,
+    "adp": 85.27,
+    "drafts": 11,
     "minPick": 34,
     "maxPick": 130
   },
@@ -880,16 +870,6 @@
     "maxPick": 163
   },
   {
-    "id": "16627",
-    "name": "Ladd McConkey",
-    "position": "WR",
-    "team": "LAC",
-    "adp": 86.33,
-    "drafts": 12,
-    "minPick": 52,
-    "maxPick": 141
-  },
-  {
     "id": "13672",
     "name": "Mike Gesicki",
     "position": "TE",
@@ -900,22 +880,22 @@
     "maxPick": 142
   },
   {
-    "id": "17044",
-    "name": "Omarion Hampton",
-    "position": "RB",
+    "id": "16627",
+    "name": "Ladd McConkey",
+    "position": "WR",
     "team": "LAC",
-    "adp": 88.55,
+    "adp": 87.82,
     "drafts": 11,
-    "minPick": 18,
-    "maxPick": 166
+    "minPick": 52,
+    "maxPick": 141
   },
   {
     "id": "17103",
     "name": "Harold Fannin",
     "position": "TE",
     "team": "CLE",
-    "adp": 88.69,
-    "drafts": 16,
+    "adp": 88.6,
+    "drafts": 15,
     "minPick": 50,
     "maxPick": 155
   },
@@ -960,14 +940,14 @@
     "maxPick": 195
   },
   {
-    "id": "16596",
-    "name": "Braelon Allen",
-    "position": "RB",
-    "team": "NYJ",
-    "adp": 90.92,
-    "drafts": 12,
-    "minPick": 41,
-    "maxPick": 141
+    "id": "17498",
+    "name": "Jordyn Tyson",
+    "position": "WR",
+    "team": "NO",
+    "adp": 91.11,
+    "drafts": 9,
+    "minPick": 6,
+    "maxPick": 175
   },
   {
     "id": "16342",
@@ -1000,6 +980,16 @@
     "maxPick": 133
   },
   {
+    "id": "17044",
+    "name": "Omarion Hampton",
+    "position": "RB",
+    "team": "LAC",
+    "adp": 91.5,
+    "drafts": 10,
+    "minPick": 18,
+    "maxPick": 166
+  },
+  {
     "id": "14102",
     "name": "DK Metcalf",
     "position": "WR",
@@ -1024,40 +1014,40 @@
     "name": "Jalen Coker",
     "position": "WR",
     "team": "CAR",
-    "adp": 93.14,
-    "drafts": 14,
+    "adp": 94.85,
+    "drafts": 13,
     "minPick": 64,
     "maxPick": 162
   },
   {
-    "id": "17498",
-    "name": "Jordyn Tyson",
+    "id": "16596",
+    "name": "Braelon Allen",
+    "position": "RB",
+    "team": "NYJ",
+    "adp": 95.45,
+    "drafts": 11,
+    "minPick": 48,
+    "maxPick": 141
+  },
+  {
+    "id": "17500",
+    "name": "Denzel Boston",
     "position": "WR",
-    "team": "NO",
-    "adp": 94.2,
+    "team": "CLE",
+    "adp": 96.6,
     "drafts": 10,
-    "minPick": 6,
-    "maxPick": 175
+    "minPick": 7,
+    "maxPick": 158
   },
   {
     "id": "15721",
     "name": "Rachaad White",
     "position": "RB",
     "team": "WAS",
-    "adp": 95.92,
-    "drafts": 12,
+    "adp": 97.27,
+    "drafts": 11,
     "minPick": 63,
     "maxPick": 176
-  },
-  {
-    "id": "14983",
-    "name": "Tyler Bass",
-    "position": "K",
-    "team": "BUF",
-    "adp": 97.5,
-    "drafts": 10,
-    "minPick": 51,
-    "maxPick": 170
   },
   {
     "id": "17512",
@@ -1068,16 +1058,6 @@
     "drafts": 8,
     "minPick": 28,
     "maxPick": 170
-  },
-  {
-    "id": "17500",
-    "name": "Denzel Boston",
-    "position": "WR",
-    "team": "CLE",
-    "adp": 99.27,
-    "drafts": 11,
-    "minPick": 7,
-    "maxPick": 158
   },
   {
     "id": "15757",
@@ -1110,16 +1090,6 @@
     "maxPick": 156
   },
   {
-    "id": "17482",
-    "name": "Mike Washington Jr.",
-    "position": "RB",
-    "team": "LV",
-    "adp": 101.25,
-    "drafts": 8,
-    "minPick": 14,
-    "maxPick": 156
-  },
-  {
     "id": "17473",
     "name": "Jadarian Price",
     "position": "RB",
@@ -1140,14 +1110,24 @@
     "maxPick": 141
   },
   {
-    "id": "17053",
-    "name": "Woody Marks",
+    "id": "17482",
+    "name": "Mike Washington Jr.",
     "position": "RB",
-    "team": "HOU",
-    "adp": 102.27,
-    "drafts": 11,
-    "minPick": 60,
-    "maxPick": 179
+    "team": "LV",
+    "adp": 102.29,
+    "drafts": 7,
+    "minPick": 14,
+    "maxPick": 156
+  },
+  {
+    "id": "17066",
+    "name": "Kyle Monangai",
+    "position": "RB",
+    "team": "CHI",
+    "adp": 102.4,
+    "drafts": 10,
+    "minPick": 48,
+    "maxPick": 168
   },
   {
     "id": "14779",
@@ -1160,12 +1140,32 @@
     "maxPick": 177
   },
   {
+    "id": "14983",
+    "name": "Tyler Bass",
+    "position": "K",
+    "team": "BUF",
+    "adp": 102.67,
+    "drafts": 9,
+    "minPick": 51,
+    "maxPick": 170
+  },
+  {
+    "id": "7836",
+    "name": "Aaron Rodgers",
+    "position": "QB",
+    "team": "FA",
+    "adp": 103,
+    "drafts": 8,
+    "minPick": 23,
+    "maxPick": 165
+  },
+  {
     "id": "15284",
     "name": "Jaylen Waddle",
     "position": "WR",
     "team": "DEN",
-    "adp": 103.5,
-    "drafts": 12,
+    "adp": 103.36,
+    "drafts": 11,
     "minPick": 61,
     "maxPick": 167
   },
@@ -1184,38 +1184,28 @@
     "name": "Emmett Johnson",
     "position": "RB",
     "team": "KC",
-    "adp": 103.75,
-    "drafts": 12,
+    "adp": 104.09,
+    "drafts": 11,
     "minPick": 21,
     "maxPick": 173
   },
   {
-    "id": "17066",
-    "name": "Kyle Monangai",
+    "id": "17053",
+    "name": "Woody Marks",
     "position": "RB",
-    "team": "CHI",
-    "adp": 104.27,
-    "drafts": 11,
-    "minPick": 48,
-    "maxPick": 168
-  },
-  {
-    "id": "7836",
-    "name": "Aaron Rodgers",
-    "position": "QB",
-    "team": "FA",
-    "adp": 104.89,
-    "drafts": 9,
-    "minPick": 23,
-    "maxPick": 165
+    "team": "HOU",
+    "adp": 104.1,
+    "drafts": 10,
+    "minPick": 60,
+    "maxPick": 179
   },
   {
     "id": "16287",
     "name": "Tre Tucker",
     "position": "WR",
     "team": "LV",
-    "adp": 105.1,
-    "drafts": 10,
+    "adp": 104.44,
+    "drafts": 9,
     "minPick": 60,
     "maxPick": 155
   },
@@ -1264,8 +1254,8 @@
     "name": "Evan McPherson",
     "position": "K",
     "team": "CIN",
-    "adp": 107.91,
-    "drafts": 11,
+    "adp": 108.1,
+    "drafts": 10,
     "minPick": 62,
     "maxPick": 172
   },
@@ -1278,26 +1268,6 @@
     "drafts": 6,
     "minPick": 3,
     "maxPick": 186
-  },
-  {
-    "id": "16684",
-    "name": "Malik Washington",
-    "position": "WR",
-    "team": "MIA",
-    "adp": 108.75,
-    "drafts": 8,
-    "minPick": 70,
-    "maxPick": 158
-  },
-  {
-    "id": "17485",
-    "name": "Kaelon Black",
-    "position": "RB",
-    "team": "SF",
-    "adp": 109,
-    "drafts": 12,
-    "minPick": 25,
-    "maxPick": 152
   },
   {
     "id": "17599",
@@ -1320,16 +1290,6 @@
     "maxPick": 156
   },
   {
-    "id": "16614",
-    "name": "Marvin Harrison Jr.",
-    "position": "WR",
-    "team": "HOU",
-    "adp": 110.09,
-    "drafts": 11,
-    "minPick": 70,
-    "maxPick": 161
-  },
-  {
     "id": "13132",
     "name": "Alvin Kamara",
     "position": "RB",
@@ -1340,44 +1300,54 @@
     "maxPick": 185
   },
   {
-    "id": "14071",
-    "name": "David Montgomery",
-    "position": "RB",
-    "team": "HOU",
+    "id": "16684",
+    "name": "Malik Washington",
+    "position": "WR",
+    "team": "MIA",
     "adp": 110.71,
     "drafts": 7,
-    "minPick": 80,
-    "maxPick": 153
+    "minPick": 70,
+    "maxPick": 158
   },
   {
-    "id": "15761",
-    "name": "Khalil Shakir",
-    "position": "WR",
-    "team": "BUF",
-    "adp": 111.11,
-    "drafts": 9,
-    "minPick": 52,
-    "maxPick": 151
+    "id": "17485",
+    "name": "Kaelon Black",
+    "position": "RB",
+    "team": "SF",
+    "adp": 111.18,
+    "drafts": 11,
+    "minPick": 25,
+    "maxPick": 152
   },
   {
     "id": "12860",
     "name": "Ka'imi Fairbairn",
     "position": "K",
     "team": "HOU",
-    "adp": 111.18,
-    "drafts": 11,
+    "adp": 112.7,
+    "drafts": 10,
     "minPick": 44,
     "maxPick": 176
   },
   {
-    "id": "14861",
-    "name": "Juwan Johnson",
-    "position": "TE",
-    "team": "NO",
-    "adp": 111.4,
-    "drafts": 5,
-    "minPick": 76,
-    "maxPick": 147
+    "id": "15761",
+    "name": "Khalil Shakir",
+    "position": "WR",
+    "team": "BUF",
+    "adp": 112.88,
+    "drafts": 8,
+    "minPick": 52,
+    "maxPick": 151
+  },
+  {
+    "id": "16614",
+    "name": "Marvin Harrison Jr.",
+    "position": "WR",
+    "team": "HOU",
+    "adp": 113.6,
+    "drafts": 10,
+    "minPick": 70,
+    "maxPick": 161
   },
   {
     "id": "11675",
@@ -1390,24 +1360,14 @@
     "maxPick": 163
   },
   {
-    "id": "16269",
-    "name": "Brenton Strange",
-    "position": "TE",
-    "team": "JAC",
-    "adp": 115.22,
-    "drafts": 9,
-    "minPick": 85,
-    "maxPick": 157
-  },
-  {
-    "id": "16680",
-    "name": "Cam Little",
-    "position": "K",
-    "team": "JAC",
-    "adp": 115.27,
-    "drafts": 11,
-    "minPick": 52,
-    "maxPick": 182
+    "id": "14071",
+    "name": "David Montgomery",
+    "position": "RB",
+    "team": "HOU",
+    "adp": 114,
+    "drafts": 6,
+    "minPick": 80,
+    "maxPick": 153
   },
   {
     "id": "12616",
@@ -1418,6 +1378,16 @@
     "drafts": 6,
     "minPick": 91,
     "maxPick": 161
+  },
+  {
+    "id": "16269",
+    "name": "Brenton Strange",
+    "position": "TE",
+    "team": "JAC",
+    "adp": 115.62,
+    "drafts": 8,
+    "minPick": 85,
+    "maxPick": 157
   },
   {
     "id": "16186",
@@ -1440,14 +1410,14 @@
     "maxPick": 151
   },
   {
-    "id": "16414",
-    "name": "Brandon Aubrey",
+    "id": "16680",
+    "name": "Cam Little",
     "position": "K",
-    "team": "DAL",
-    "adp": 117.83,
-    "drafts": 12,
-    "minPick": 68,
-    "maxPick": 167
+    "team": "JAC",
+    "adp": 117.9,
+    "drafts": 10,
+    "minPick": 52,
+    "maxPick": 182
   },
   {
     "id": "16584",
@@ -1460,24 +1430,14 @@
     "maxPick": 162
   },
   {
-    "id": "17475",
-    "name": "Seth McGowan",
-    "position": "RB",
-    "team": "IND",
-    "adp": 123.83,
-    "drafts": 6,
-    "minPick": 37,
-    "maxPick": 164
-  },
-  {
-    "id": "16681",
-    "name": "Will Reichard",
+    "id": "16414",
+    "name": "Brandon Aubrey",
     "position": "K",
-    "team": "MIN",
-    "adp": 124.27,
+    "team": "DAL",
+    "adp": 118.55,
     "drafts": 11,
-    "minPick": 47,
-    "maxPick": 185
+    "minPick": 68,
+    "maxPick": 167
   },
   {
     "id": "16618",
@@ -1490,6 +1450,16 @@
     "maxPick": 168
   },
   {
+    "id": "17475",
+    "name": "Seth McGowan",
+    "position": "RB",
+    "team": "IND",
+    "adp": 124.8,
+    "drafts": 5,
+    "minPick": 37,
+    "maxPick": 164
+  },
+  {
     "id": "15255",
     "name": "Kenneth Gainwell",
     "position": "RB",
@@ -1500,14 +1470,14 @@
     "maxPick": 162
   },
   {
-    "id": "15329",
-    "name": "Kyle Pitts",
-    "position": "TE",
-    "team": "ATL",
-    "adp": 126.12,
-    "drafts": 8,
-    "minPick": 85,
-    "maxPick": 147
+    "id": "16681",
+    "name": "Will Reichard",
+    "position": "K",
+    "team": "MIN",
+    "adp": 126.6,
+    "drafts": 10,
+    "minPick": 47,
+    "maxPick": 185
   },
   {
     "id": "13674",
@@ -1518,6 +1488,16 @@
     "drafts": 6,
     "minPick": 86,
     "maxPick": 166
+  },
+  {
+    "id": "15329",
+    "name": "Kyle Pitts",
+    "position": "TE",
+    "team": "ATL",
+    "adp": 127.71,
+    "drafts": 7,
+    "minPick": 85,
+    "maxPick": 147
   },
   {
     "id": "11150",
@@ -1540,16 +1520,6 @@
     "maxPick": 145
   },
   {
-    "id": "13772",
-    "name": "Dalton Schultz",
-    "position": "TE",
-    "team": "HOU",
-    "adp": 128.44,
-    "drafts": 9,
-    "minPick": 69,
-    "maxPick": 184
-  },
-  {
     "id": "16174",
     "name": "Chris Rodriguez",
     "position": "RB",
@@ -1570,24 +1540,14 @@
     "maxPick": 180
   },
   {
-    "id": "15979",
-    "name": "Cameron Dicker",
-    "position": "K",
-    "team": "LAC",
-    "adp": 133,
-    "drafts": 6,
-    "minPick": 75,
-    "maxPick": 187
-  },
-  {
-    "id": "12437",
-    "name": "Jason Myers",
-    "position": "K",
-    "team": "SEA",
-    "adp": 134.5,
-    "drafts": 10,
-    "minPick": 63,
-    "maxPick": 186
+    "id": "13772",
+    "name": "Dalton Schultz",
+    "position": "TE",
+    "team": "HOU",
+    "adp": 133.75,
+    "drafts": 8,
+    "minPick": 69,
+    "maxPick": 184
   },
   {
     "id": "13719",
@@ -1600,6 +1560,26 @@
     "maxPick": 193
   },
   {
+    "id": "12437",
+    "name": "Jason Myers",
+    "position": "K",
+    "team": "SEA",
+    "adp": 136.78,
+    "drafts": 9,
+    "minPick": 63,
+    "maxPick": 186
+  },
+  {
+    "id": "15979",
+    "name": "Cameron Dicker",
+    "position": "K",
+    "team": "LAC",
+    "adp": 139.2,
+    "drafts": 5,
+    "minPick": 75,
+    "maxPick": 187
+  },
+  {
     "id": "16846",
     "name": "Jake Bates",
     "position": "K",
@@ -1608,16 +1588,6 @@
     "drafts": 8,
     "minPick": 83,
     "maxPick": 188
-  },
-  {
-    "id": "13354",
-    "name": "Harrison Butker",
-    "position": "K",
-    "team": "KC",
-    "adp": 153,
-    "drafts": 7,
-    "minPick": 91,
-    "maxPick": 201
   },
   {
     "id": "12676",
@@ -1638,5 +1608,15 @@
     "drafts": 6,
     "minPick": 82,
     "maxPick": 202
+  },
+  {
+    "id": "13354",
+    "name": "Harrison Butker",
+    "position": "K",
+    "team": "KC",
+    "adp": 157.17,
+    "drafts": 6,
+    "minPick": 91,
+    "maxPick": 201
   }
 ]
