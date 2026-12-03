@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T10:17:44.288Z",
+  "lastUpdated": "2026-12-03T14:37:46.147Z",
   "players": [
     {
       "id": "9221",
@@ -8,13 +8,13 @@
       "team": "DET",
       "adp": {
         "sleeper": 1.4,
-        "mfl": 1.27,
+        "mfl": 1.67,
         "espn": 1
       },
-      "medianAdp": 1.27,
+      "medianAdp": 1.4,
       "bestAdp": 1,
-      "worstAdp": 1.4,
-      "adpSpread": 0.3999999999999999
+      "worstAdp": 1.67,
+      "adpSpread": 0.6699999999999999
     },
     {
       "id": "9509",
@@ -38,13 +38,13 @@
       "team": "SEA",
       "adp": {
         "sleeper": null,
-        "mfl": 5.15,
+        "mfl": 5.08,
         "espn": 5
       },
       "medianAdp": 5,
       "bestAdp": 5,
-      "worstAdp": 5.15,
-      "adpSpread": 0.15000000000000036
+      "worstAdp": 5.08,
+      "adpSpread": 0.08000000000000007
     },
     {
       "id": "15281",
@@ -53,13 +53,13 @@
       "team": "CIN",
       "adp": {
         "sleeper": null,
-        "mfl": 5.42,
+        "mfl": 6.08,
         "espn": 4
       },
       "medianAdp": 5,
       "bestAdp": 4,
-      "worstAdp": 5.42,
-      "adpSpread": 1.42
+      "worstAdp": 6.08,
+      "adpSpread": 2.08
     },
     {
       "id": "4034",
@@ -68,13 +68,13 @@
       "team": "SF",
       "adp": {
         "sleeper": 5.1,
-        "mfl": 6.73,
+        "mfl": 16,
         "espn": 6
       },
       "medianAdp": 6,
       "bestAdp": 5.1,
-      "worstAdp": 6.73,
-      "adpSpread": 1.6300000000000008
+      "worstAdp": 16,
+      "adpSpread": 10.9
     },
     {
       "id": "6813",
@@ -83,13 +83,13 @@
       "team": "IND",
       "adp": {
         "sleeper": 6.8,
-        "mfl": 27.85,
+        "mfl": 30.86,
         "espn": 7
       },
       "medianAdp": 7,
       "bestAdp": 6.8,
-      "worstAdp": 27.85,
-      "adpSpread": 21.05
+      "worstAdp": 30.86,
+      "adpSpread": 24.06
     },
     {
       "id": "15287",
@@ -98,13 +98,13 @@
       "team": "DET",
       "adp": {
         "sleeper": null,
-        "mfl": 11.36,
+        "mfl": 11.64,
         "espn": 8
       },
       "medianAdp": 10,
       "bestAdp": 8,
-      "worstAdp": 11.36,
-      "adpSpread": 3.3599999999999994
+      "worstAdp": 11.64,
+      "adpSpread": 3.6400000000000006
     },
     {
       "id": "14832",
@@ -113,13 +113,13 @@
       "team": "DAL",
       "adp": {
         "sleeper": null,
-        "mfl": 12.43,
+        "mfl": 12.64,
         "espn": 9
       },
       "medianAdp": 11,
       "bestAdp": 9,
-      "worstAdp": 12.43,
-      "adpSpread": 3.4299999999999997
+      "worstAdp": 12.64,
+      "adpSpread": 3.6400000000000006
     },
     {
       "id": "8138",
@@ -128,13 +128,13 @@
       "team": "BUF",
       "adp": {
         "sleeper": 9.5,
-        "mfl": 12.57,
+        "mfl": 16.36,
         "espn": 12
       },
       "medianAdp": 12,
       "bestAdp": 9.5,
-      "worstAdp": 12.57,
-      "adpSpread": 3.0700000000000003
+      "worstAdp": 16.36,
+      "adpSpread": 6.859999999999999
     },
     {
       "id": "9226",
@@ -158,28 +158,13 @@
       "team": "PHI",
       "adp": {
         "sleeper": 11.2,
-        "mfl": 49,
+        "mfl": 49.29,
         "espn": 15
       },
       "medianAdp": 15,
       "bestAdp": 11.2,
-      "worstAdp": 49,
-      "adpSpread": 37.8
-    },
-    {
-      "id": "12527",
-      "name": "Ashton Jeanty",
-      "position": "RB",
-      "team": "LV",
-      "adp": {
-        "sleeper": 16.9,
-        "mfl": 51.08,
-        "espn": 16
-      },
-      "medianAdp": 16.9,
-      "bestAdp": 16,
-      "worstAdp": 51.08,
-      "adpSpread": 35.08
+      "worstAdp": 49.29,
+      "adpSpread": 38.09
     },
     {
       "id": "14836",
@@ -188,13 +173,28 @@
       "team": "MIN",
       "adp": {
         "sleeper": null,
-        "mfl": 23,
+        "mfl": 22.85,
         "espn": 10
       },
-      "medianAdp": 17,
+      "medianAdp": 16,
       "bestAdp": 10,
-      "worstAdp": 23,
-      "adpSpread": 13
+      "worstAdp": 22.85,
+      "adpSpread": 12.850000000000001
+    },
+    {
+      "id": "12527",
+      "name": "Ashton Jeanty",
+      "position": "RB",
+      "team": "LV",
+      "adp": {
+        "sleeper": 16.9,
+        "mfl": 52.75,
+        "espn": 16
+      },
+      "medianAdp": 16.9,
+      "bestAdp": 16,
+      "worstAdp": 52.75,
+      "adpSpread": 36.75
     },
     {
       "id": "8151",
@@ -203,13 +203,13 @@
       "team": "KC",
       "adp": {
         "sleeper": 19.7,
-        "mfl": 12,
+        "mfl": 15,
         "espn": 18
       },
       "medianAdp": 18,
-      "bestAdp": 12,
+      "bestAdp": 15,
       "worstAdp": 19.7,
-      "adpSpread": 7.699999999999999
+      "adpSpread": 4.699999999999999
     },
     {
       "id": "3198",
@@ -218,13 +218,13 @@
       "team": "BAL",
       "adp": {
         "sleeper": 18.5,
-        "mfl": 23.36,
+        "mfl": 25.33,
         "espn": 11
       },
       "medianAdp": 18.5,
       "bestAdp": 11,
-      "worstAdp": 23.36,
-      "adpSpread": 12.36
+      "worstAdp": 25.33,
+      "adpSpread": 14.329999999999998
     },
     {
       "id": "12507",
@@ -233,13 +233,13 @@
       "team": "LAC",
       "adp": {
         "sleeper": 15.9,
-        "mfl": 98,
+        "mfl": 90.5,
         "espn": 19
       },
       "medianAdp": 19,
       "bestAdp": 15.9,
-      "worstAdp": 98,
-      "adpSpread": 82.1
+      "worstAdp": 90.5,
+      "adpSpread": 74.6
     },
     {
       "id": "4984",
@@ -248,13 +248,13 @@
       "team": "BUF",
       "adp": {
         "sleeper": 20.7,
-        "mfl": 4.15,
+        "mfl": 3.62,
         "espn": 36
       },
       "medianAdp": 20.7,
-      "bestAdp": 4.15,
+      "bestAdp": 3.62,
       "worstAdp": 36,
-      "adpSpread": 31.85
+      "adpSpread": 32.38
     },
     {
       "id": "16641",
@@ -278,13 +278,13 @@
       "team": "CIN",
       "adp": {
         "sleeper": 13.8,
-        "mfl": 26.91,
+        "mfl": 35.91,
         "espn": 23
       },
       "medianAdp": 23,
       "bestAdp": 13.8,
-      "worstAdp": 26.91,
-      "adpSpread": 13.11
+      "worstAdp": 35.91,
+      "adpSpread": 22.109999999999996
     },
     {
       "id": "15794",
@@ -293,43 +293,13 @@
       "team": "ARI",
       "adp": {
         "sleeper": null,
-        "mfl": 26.77,
+        "mfl": 27.77,
         "espn": 20
       },
-      "medianAdp": 23,
+      "medianAdp": 24,
       "bestAdp": 20,
-      "worstAdp": 26.77,
-      "adpSpread": 6.77
-    },
-    {
-      "id": "15751",
-      "name": "Drake London",
-      "position": "WR",
-      "team": "ATL",
-      "adp": {
-        "sleeper": null,
-        "mfl": 40.85,
-        "espn": 14
-      },
-      "medianAdp": 27,
-      "bestAdp": 14,
-      "worstAdp": 40.85,
-      "adpSpread": 26.85
-    },
-    {
-      "id": "13287",
-      "name": "Jeremiyah Love",
-      "position": "RB",
-      "team": "ARI",
-      "adp": {
-        "sleeper": 27.7,
-        "mfl": 109.2,
-        "espn": 17
-      },
-      "medianAdp": 27.7,
-      "bestAdp": 17,
-      "worstAdp": 109.2,
-      "adpSpread": 92.2
+      "worstAdp": 27.77,
+      "adpSpread": 7.77
     },
     {
       "id": "16615",
@@ -338,43 +308,43 @@
       "team": "NYG",
       "adp": {
         "sleeper": null,
-        "mfl": 29.69,
+        "mfl": 27.86,
         "espn": 27
       },
-      "medianAdp": 28,
+      "medianAdp": 27,
       "bestAdp": 27,
-      "worstAdp": 29.69,
-      "adpSpread": 2.6900000000000013
+      "worstAdp": 27.86,
+      "adpSpread": 0.8599999999999994
     },
     {
-      "id": "16211",
-      "name": "Puka Nacua",
+      "id": "15751",
+      "name": "Drake London",
       "position": "WR",
-      "team": "LAR",
+      "team": "ATL",
       "adp": {
         "sleeper": null,
-        "mfl": 54.09,
-        "espn": 3
+        "mfl": 39.38,
+        "espn": 14
       },
-      "medianAdp": 29,
-      "bestAdp": 3,
-      "worstAdp": 54.09,
-      "adpSpread": 51.09
+      "medianAdp": 27,
+      "bestAdp": 14,
+      "worstAdp": 39.38,
+      "adpSpread": 25.380000000000003
     },
     {
-      "id": "8150",
-      "name": "Kyren Williams",
+      "id": "13287",
+      "name": "Jeremiyah Love",
       "position": "RB",
-      "team": "LAR",
+      "team": "ARI",
       "adp": {
-        "sleeper": 26.7,
-        "mfl": 29.08,
-        "espn": 38
+        "sleeper": 27.7,
+        "mfl": 69.17,
+        "espn": 17
       },
-      "medianAdp": 29.08,
-      "bestAdp": 26.7,
-      "worstAdp": 38,
-      "adpSpread": 11.3
+      "medianAdp": 27.7,
+      "bestAdp": 17,
+      "worstAdp": 69.17,
+      "adpSpread": 52.17
     },
     {
       "id": "7588",
@@ -383,13 +353,13 @@
       "team": "DAL",
       "adp": {
         "sleeper": 32.5,
-        "mfl": 23,
+        "mfl": 25.18,
         "espn": 30
       },
       "medianAdp": 30,
-      "bestAdp": 23,
+      "bestAdp": 25.18,
       "worstAdp": 32.5,
-      "adpSpread": 9.5
+      "adpSpread": 7.32
     },
     {
       "id": "15290",
@@ -398,13 +368,43 @@
       "team": "HOU",
       "adp": {
         "sleeper": null,
-        "mfl": 34.77,
+        "mfl": 35.85,
         "espn": 25
       },
       "medianAdp": 30,
       "bestAdp": 25,
-      "worstAdp": 34.77,
-      "adpSpread": 9.770000000000003
+      "worstAdp": 35.85,
+      "adpSpread": 10.850000000000001
+    },
+    {
+      "id": "16211",
+      "name": "Puka Nacua",
+      "position": "WR",
+      "team": "LAR",
+      "adp": {
+        "sleeper": null,
+        "mfl": 56.45,
+        "espn": 3
+      },
+      "medianAdp": 30,
+      "bestAdp": 3,
+      "worstAdp": 56.45,
+      "adpSpread": 53.45
+    },
+    {
+      "id": "8150",
+      "name": "Kyren Williams",
+      "position": "RB",
+      "team": "LAR",
+      "adp": {
+        "sleeper": 26.7,
+        "mfl": 31.8,
+        "espn": 38
+      },
+      "medianAdp": 31.8,
+      "bestAdp": 26.7,
+      "worstAdp": 38,
+      "adpSpread": 11.3
     },
     {
       "id": "15754",
@@ -413,13 +413,13 @@
       "team": "NO",
       "adp": {
         "sleeper": null,
-        "mfl": 35.5,
+        "mfl": 36.92,
         "espn": 29
       },
-      "medianAdp": 32,
+      "medianAdp": 33,
       "bestAdp": 29,
-      "worstAdp": 35.5,
-      "adpSpread": 6.5
+      "worstAdp": 36.92,
+      "adpSpread": 7.920000000000002
     },
     {
       "id": "8155",
@@ -428,28 +428,13 @@
       "team": "NYJ",
       "adp": {
         "sleeper": 34,
-        "mfl": 55.1,
+        "mfl": 58,
         "espn": 22
       },
       "medianAdp": 34,
       "bestAdp": 22,
-      "worstAdp": 55.1,
-      "adpSpread": 33.1
-    },
-    {
-      "id": "16194",
-      "name": "Rashee Rice",
-      "position": "WR",
-      "team": "KC",
-      "adp": {
-        "sleeper": null,
-        "mfl": 44.82,
-        "espn": 24
-      },
-      "medianAdp": 34,
-      "bestAdp": 24,
-      "worstAdp": 44.82,
-      "adpSpread": 20.82
+      "worstAdp": 58,
+      "adpSpread": 36
     },
     {
       "id": "14835",
@@ -458,13 +443,28 @@
       "team": "CIN",
       "adp": {
         "sleeper": null,
-        "mfl": 23,
+        "mfl": 27.71,
         "espn": 46
       },
-      "medianAdp": 35,
-      "bestAdp": 23,
+      "medianAdp": 37,
+      "bestAdp": 27.71,
       "worstAdp": 46,
-      "adpSpread": 23
+      "adpSpread": 18.29
+    },
+    {
+      "id": "16194",
+      "name": "Rashee Rice",
+      "position": "WR",
+      "team": "KC",
+      "adp": {
+        "sleeper": null,
+        "mfl": 50.17,
+        "espn": 24
+      },
+      "medianAdp": 37,
+      "bestAdp": 24,
+      "worstAdp": 50.17,
+      "adpSpread": 26.17
     },
     {
       "id": "16190",
@@ -473,28 +473,13 @@
       "team": "BAL",
       "adp": {
         "sleeper": null,
-        "mfl": 46.18,
+        "mfl": 42,
         "espn": 33
       },
-      "medianAdp": 40,
+      "medianAdp": 38,
       "bestAdp": 33,
-      "worstAdp": 46.18,
-      "adpSpread": 13.18
-    },
-    {
-      "id": "15762",
-      "name": "George Pickens",
-      "position": "WR",
-      "team": "DAL",
-      "adp": {
-        "sleeper": null,
-        "mfl": 51.9,
-        "espn": 28
-      },
-      "medianAdp": 40,
-      "bestAdp": 28,
-      "worstAdp": 51.9,
-      "adpSpread": 23.9
+      "worstAdp": 42,
+      "adpSpread": 9
     },
     {
       "id": "12481",
@@ -503,13 +488,13 @@
       "team": "NYG",
       "adp": {
         "sleeper": 40.1,
-        "mfl": 63.83,
+        "mfl": 65.6,
         "espn": 40
       },
       "medianAdp": 40.1,
       "bestAdp": 40,
-      "worstAdp": 63.83,
-      "adpSpread": 23.83
+      "worstAdp": 65.6,
+      "adpSpread": 25.599999999999994
     },
     {
       "id": "11584",
@@ -518,13 +503,13 @@
       "team": "TB",
       "adp": {
         "sleeper": 43.8,
-        "mfl": 21.08,
+        "mfl": 21.69,
         "espn": 41
       },
       "medianAdp": 41,
-      "bestAdp": 21.08,
+      "bestAdp": 21.69,
       "worstAdp": 43.8,
-      "adpSpread": 22.72
+      "adpSpread": 22.109999999999996
     },
     {
       "id": "17071",
@@ -533,13 +518,28 @@
       "team": "CAR",
       "adp": {
         "sleeper": null,
-        "mfl": 46.29,
+        "mfl": 46.21,
         "espn": 35
       },
       "medianAdp": 41,
       "bestAdp": 35,
-      "worstAdp": 46.29,
-      "adpSpread": 11.29
+      "worstAdp": 46.21,
+      "adpSpread": 11.21
+    },
+    {
+      "id": "15762",
+      "name": "George Pickens",
+      "position": "WR",
+      "team": "DAL",
+      "adp": {
+        "sleeper": null,
+        "mfl": 54.27,
+        "espn": 28
+      },
+      "medianAdp": 41,
+      "bestAdp": 28,
+      "worstAdp": 54.27,
+      "adpSpread": 26.270000000000003
     },
     {
       "id": "7543",
@@ -548,13 +548,13 @@
       "team": "NO",
       "adp": {
         "sleeper": 41.7,
-        "mfl": 96.75,
+        "mfl": 92.86,
         "espn": 32
       },
       "medianAdp": 41.7,
       "bestAdp": 32,
-      "worstAdp": 96.75,
-      "adpSpread": 64.75
+      "worstAdp": 92.86,
+      "adpSpread": 60.86
     },
     {
       "id": "6790",
@@ -563,28 +563,13 @@
       "team": "CHI",
       "adp": {
         "sleeper": 48.8,
-        "mfl": 32.54,
+        "mfl": 39.08,
         "espn": 42
       },
       "medianAdp": 42,
-      "bestAdp": 32.54,
+      "bestAdp": 39.08,
       "worstAdp": 48.8,
-      "adpSpread": 16.259999999999998
-    },
-    {
-      "id": "4881",
-      "name": "Lamar Jackson",
-      "position": "QB",
-      "team": "BAL",
-      "adp": {
-        "sleeper": 31.1,
-        "mfl": null,
-        "espn": 58
-      },
-      "medianAdp": 45,
-      "bestAdp": 31.1,
-      "worstAdp": 58,
-      "adpSpread": 26.9
+      "adpSpread": 9.719999999999999
     },
     {
       "id": "15753",
@@ -593,28 +578,13 @@
       "team": "NYJ",
       "adp": {
         "sleeper": null,
-        "mfl": 48.6,
+        "mfl": 51.3,
         "espn": 43
       },
-      "medianAdp": 46,
+      "medianAdp": 47,
       "bestAdp": 43,
-      "worstAdp": 48.6,
-      "adpSpread": 5.600000000000001
-    },
-    {
-      "id": "14104",
-      "name": "A.J. Brown",
-      "position": "WR",
-      "team": "NE",
-      "adp": {
-        "sleeper": null,
-        "mfl": 66,
-        "espn": 26
-      },
-      "medianAdp": 46,
-      "bestAdp": 26,
-      "worstAdp": 66,
-      "adpSpread": 40
+      "worstAdp": 51.3,
+      "adpSpread": 8.299999999999997
     },
     {
       "id": "11564",
@@ -623,13 +593,28 @@
       "team": "NE",
       "adp": {
         "sleeper": 47.1,
-        "mfl": 48.36,
+        "mfl": 41.45,
         "espn": 60
       },
-      "medianAdp": 48.36,
-      "bestAdp": 47.1,
+      "medianAdp": 47.1,
+      "bestAdp": 41.45,
       "worstAdp": 60,
-      "adpSpread": 12.899999999999999
+      "adpSpread": 18.549999999999997
+    },
+    {
+      "id": "14104",
+      "name": "A.J. Brown",
+      "position": "WR",
+      "team": "NE",
+      "adp": {
+        "sleeper": null,
+        "mfl": 72.6,
+        "espn": 26
+      },
+      "medianAdp": 49,
+      "bestAdp": 26,
+      "worstAdp": 72.6,
+      "adpSpread": 46.599999999999994
     },
     {
       "id": "15756",
@@ -638,118 +623,13 @@
       "team": "DET",
       "adp": {
         "sleeper": null,
-        "mfl": 49.08,
+        "mfl": 54.54,
         "espn": 49
       },
-      "medianAdp": 49,
+      "medianAdp": 52,
       "bestAdp": 49,
-      "worstAdp": 49.08,
-      "adpSpread": 0.0799999999999983
-    },
-    {
-      "id": "15789",
-      "name": "Christian Watson",
-      "position": "WR",
-      "team": "GB",
-      "adp": {
-        "sleeper": null,
-        "mfl": 28.38,
-        "espn": 76
-      },
-      "medianAdp": 52,
-      "bestAdp": 28.38,
-      "worstAdp": 76,
-      "adpSpread": 47.620000000000005
-    },
-    {
-      "id": "17070",
-      "name": "Luther Burden",
-      "position": "WR",
-      "team": "CHI",
-      "adp": {
-        "sleeper": null,
-        "mfl": 50.71,
-        "espn": 54
-      },
-      "medianAdp": 52,
-      "bestAdp": 50.71,
-      "worstAdp": 54,
-      "adpSpread": 3.289999999999999
-    },
-    {
-      "id": "6770",
-      "name": "Joe Burrow",
-      "position": "QB",
-      "team": "CIN",
-      "adp": {
-        "sleeper": 52.3,
-        "mfl": 17.46,
-        "espn": 81
-      },
-      "medianAdp": 52.3,
-      "bestAdp": 17.46,
-      "worstAdp": 81,
-      "adpSpread": 63.54
-    },
-    {
-      "id": "17104",
-      "name": "Colston Loveland",
-      "position": "TE",
-      "team": "CHI",
-      "adp": {
-        "sleeper": null,
-        "mfl": 55,
-        "espn": 50
-      },
-      "medianAdp": 53,
-      "bestAdp": 50,
-      "worstAdp": 55,
-      "adpSpread": 5
-    },
-    {
-      "id": "16192",
-      "name": "Parker Washington",
-      "position": "WR",
-      "team": "JAC",
-      "adp": {
-        "sleeper": null,
-        "mfl": 31.75,
-        "espn": 77
-      },
-      "medianAdp": 54,
-      "bestAdp": 31.75,
-      "worstAdp": 77,
-      "adpSpread": 45.25
-    },
-    {
-      "id": "12512",
-      "name": "Quinshon Judkins",
-      "position": "RB",
-      "team": "CLE",
-      "adp": {
-        "sleeper": 54.3,
-        "mfl": 85,
-        "espn": 39
-      },
-      "medianAdp": 54.3,
-      "bestAdp": 39,
-      "worstAdp": 85,
-      "adpSpread": 46
-    },
-    {
-      "id": "17081",
-      "name": "Emeka Egbuka",
-      "position": "WR",
-      "team": "TB",
-      "adp": {
-        "sleeper": null,
-        "mfl": 75.55,
-        "espn": 34
-      },
-      "medianAdp": 55,
-      "bestAdp": 34,
-      "worstAdp": 75.55,
-      "adpSpread": 41.55
+      "worstAdp": 54.54,
+      "adpSpread": 5.539999999999999
     },
     {
       "id": "15282",
@@ -758,28 +638,118 @@
       "team": "PHI",
       "adp": {
         "sleeper": null,
-        "mfl": 67.71,
+        "mfl": 60.6,
         "espn": 44
       },
-      "medianAdp": 56,
+      "medianAdp": 52,
       "bestAdp": 44,
-      "worstAdp": 67.71,
-      "adpSpread": 23.709999999999994
+      "worstAdp": 60.6,
+      "adpSpread": 16.6
     },
     {
-      "id": "6904",
-      "name": "Jalen Hurts",
+      "id": "6770",
+      "name": "Joe Burrow",
       "position": "QB",
-      "team": "PHI",
+      "team": "CIN",
       "adp": {
-        "sleeper": 58.9,
-        "mfl": null,
-        "espn": 62
+        "sleeper": 52.3,
+        "mfl": 13.62,
+        "espn": 81
       },
-      "medianAdp": 60,
-      "bestAdp": 58.9,
-      "worstAdp": 62,
-      "adpSpread": 3.1000000000000014
+      "medianAdp": 52.3,
+      "bestAdp": 13.62,
+      "worstAdp": 81,
+      "adpSpread": 67.38
+    },
+    {
+      "id": "17070",
+      "name": "Luther Burden",
+      "position": "WR",
+      "team": "CHI",
+      "adp": {
+        "sleeper": null,
+        "mfl": 52.07,
+        "espn": 54
+      },
+      "medianAdp": 53,
+      "bestAdp": 52.07,
+      "worstAdp": 54,
+      "adpSpread": 1.9299999999999997
+    },
+    {
+      "id": "17104",
+      "name": "Colston Loveland",
+      "position": "TE",
+      "team": "CHI",
+      "adp": {
+        "sleeper": null,
+        "mfl": 55.55,
+        "espn": 50
+      },
+      "medianAdp": 53,
+      "bestAdp": 50,
+      "worstAdp": 55.55,
+      "adpSpread": 5.549999999999997
+    },
+    {
+      "id": "17081",
+      "name": "Emeka Egbuka",
+      "position": "WR",
+      "team": "TB",
+      "adp": {
+        "sleeper": null,
+        "mfl": 72.83,
+        "espn": 34
+      },
+      "medianAdp": 53,
+      "bestAdp": 34,
+      "worstAdp": 72.83,
+      "adpSpread": 38.83
+    },
+    {
+      "id": "15789",
+      "name": "Christian Watson",
+      "position": "WR",
+      "team": "GB",
+      "adp": {
+        "sleeper": null,
+        "mfl": 31.38,
+        "espn": 76
+      },
+      "medianAdp": 54,
+      "bestAdp": 31.38,
+      "worstAdp": 76,
+      "adpSpread": 44.620000000000005
+    },
+    {
+      "id": "12512",
+      "name": "Quinshon Judkins",
+      "position": "RB",
+      "team": "CLE",
+      "adp": {
+        "sleeper": 54.3,
+        "mfl": 94.14,
+        "espn": 39
+      },
+      "medianAdp": 54.3,
+      "bestAdp": 39,
+      "worstAdp": 94.14,
+      "adpSpread": 55.14
+    },
+    {
+      "id": "16192",
+      "name": "Parker Washington",
+      "position": "WR",
+      "team": "JAC",
+      "adp": {
+        "sleeper": null,
+        "mfl": 33.33,
+        "espn": 77
+      },
+      "medianAdp": 55,
+      "bestAdp": 33.33,
+      "worstAdp": 77,
+      "adpSpread": 43.67
     },
     {
       "id": "11566",
@@ -788,13 +758,43 @@
       "team": "WAS",
       "adp": {
         "sleeper": 68.4,
-        "mfl": 61.3,
+        "mfl": 54.6,
         "espn": 56
       },
-      "medianAdp": 61.3,
-      "bestAdp": 56,
+      "medianAdp": 56,
+      "bestAdp": 54.6,
       "worstAdp": 68.4,
-      "adpSpread": 12.400000000000006
+      "adpSpread": 13.800000000000004
+    },
+    {
+      "id": "4881",
+      "name": "Lamar Jackson",
+      "position": "QB",
+      "team": "BAL",
+      "adp": {
+        "sleeper": 31.1,
+        "mfl": 63.83,
+        "espn": 58
+      },
+      "medianAdp": 58,
+      "bestAdp": 31.1,
+      "worstAdp": 63.83,
+      "adpSpread": 32.73
+    },
+    {
+      "id": "6904",
+      "name": "Jalen Hurts",
+      "position": "QB",
+      "team": "PHI",
+      "adp": {
+        "sleeper": 58.9,
+        "mfl": 59.8,
+        "espn": 62
+      },
+      "medianAdp": 59.8,
+      "bestAdp": 58.9,
+      "worstAdp": 62,
+      "adpSpread": 3.1000000000000014
     },
     {
       "id": "16616",
@@ -803,13 +803,13 @@
       "team": "CHI",
       "adp": {
         "sleeper": null,
-        "mfl": 79.3,
+        "mfl": 76.8,
         "espn": 45
       },
-      "medianAdp": 62,
+      "medianAdp": 61,
       "bestAdp": 45,
-      "worstAdp": 79.3,
-      "adpSpread": 34.3
+      "worstAdp": 76.8,
+      "adpSpread": 31.799999999999997
     },
     {
       "id": "12490",
@@ -818,13 +818,13 @@
       "team": "JAX",
       "adp": {
         "sleeper": 62.3,
-        "mfl": 42.69,
+        "mfl": 46.85,
         "espn": 64
       },
       "medianAdp": 62.3,
-      "bestAdp": 42.69,
+      "bestAdp": 46.85,
       "worstAdp": 64,
-      "adpSpread": 21.310000000000002
+      "adpSpread": 17.15
     },
     {
       "id": "5892",
@@ -833,28 +833,13 @@
       "team": "HOU",
       "adp": {
         "sleeper": 46.9,
-        "mfl": 110.67,
+        "mfl": 112.4,
         "espn": 65
       },
       "medianAdp": 65,
       "bestAdp": 46.9,
-      "worstAdp": 110.67,
-      "adpSpread": 63.77
-    },
-    {
-      "id": "13286",
-      "name": "Jadarian Price",
-      "position": "RB",
-      "team": "SEA",
-      "adp": {
-        "sleeper": 61.6,
-        "mfl": 108.86,
-        "espn": 67
-      },
-      "medianAdp": 67,
-      "bestAdp": 61.6,
-      "worstAdp": 108.86,
-      "adpSpread": 47.26
+      "worstAdp": 112.4,
+      "adpSpread": 65.5
     },
     {
       "id": "17075",
@@ -863,73 +848,28 @@
       "team": "GB",
       "adp": {
         "sleeper": null,
-        "mfl": 43.85,
+        "mfl": 42.69,
         "espn": 90
       },
-      "medianAdp": 67,
-      "bestAdp": 43.85,
+      "medianAdp": 66,
+      "bestAdp": 42.69,
       "worstAdp": 90,
-      "adpSpread": 46.15
+      "adpSpread": 47.31
     },
     {
-      "id": "8228",
-      "name": "Jaylen Warren",
+      "id": "13286",
+      "name": "Jadarian Price",
       "position": "RB",
-      "team": "PIT",
+      "team": "SEA",
       "adp": {
-        "sleeper": 70,
-        "mfl": 39.8,
-        "espn": 70
+        "sleeper": 61.6,
+        "mfl": 105.4,
+        "espn": 67
       },
-      "medianAdp": 70,
-      "bestAdp": 39.8,
-      "worstAdp": 70,
-      "adpSpread": 30.200000000000003
-    },
-    {
-      "id": "11560",
-      "name": "Caleb Williams",
-      "position": "QB",
-      "team": "CHI",
-      "adp": {
-        "sleeper": 71.6,
-        "mfl": 41.42,
-        "espn": 104
-      },
-      "medianAdp": 71.6,
-      "bestAdp": 41.42,
-      "worstAdp": 104,
-      "adpSpread": 62.58
-    },
-    {
-      "id": "16214",
-      "name": "Sam LaPorta",
-      "position": "TE",
-      "team": "DET",
-      "adp": {
-        "sleeper": null,
-        "mfl": 65.36,
-        "espn": 80
-      },
-      "medianAdp": 73,
-      "bestAdp": 65.36,
-      "worstAdp": 80,
-      "adpSpread": 14.64
-    },
-    {
-      "id": "16627",
-      "name": "Ladd McConkey",
-      "position": "WR",
-      "team": "LAC",
-      "adp": {
-        "sleeper": null,
-        "mfl": 98.14,
-        "espn": 47
-      },
-      "medianAdp": 73,
-      "bestAdp": 47,
-      "worstAdp": 98.14,
-      "adpSpread": 51.14
+      "medianAdp": 67,
+      "bestAdp": 61.6,
+      "worstAdp": 105.4,
+      "adpSpread": 43.800000000000004
     },
     {
       "id": "17497",
@@ -938,13 +878,58 @@
       "team": "TEN",
       "adp": {
         "sleeper": null,
-        "mfl": 77.2,
+        "mfl": 66.9,
         "espn": 72
       },
-      "medianAdp": 75,
-      "bestAdp": 72,
-      "worstAdp": 77.2,
-      "adpSpread": 5.200000000000003
+      "medianAdp": 69,
+      "bestAdp": 66.9,
+      "worstAdp": 72,
+      "adpSpread": 5.099999999999994
+    },
+    {
+      "id": "8228",
+      "name": "Jaylen Warren",
+      "position": "RB",
+      "team": "PIT",
+      "adp": {
+        "sleeper": 70,
+        "mfl": 41.64,
+        "espn": 70
+      },
+      "medianAdp": 70,
+      "bestAdp": 41.64,
+      "worstAdp": 70,
+      "adpSpread": 28.36
+    },
+    {
+      "id": "11560",
+      "name": "Caleb Williams",
+      "position": "QB",
+      "team": "CHI",
+      "adp": {
+        "sleeper": 71.6,
+        "mfl": 35.25,
+        "espn": 104
+      },
+      "medianAdp": 71.6,
+      "bestAdp": 35.25,
+      "worstAdp": 104,
+      "adpSpread": 68.75
+    },
+    {
+      "id": "16214",
+      "name": "Sam LaPorta",
+      "position": "TE",
+      "team": "DET",
+      "adp": {
+        "sleeper": null,
+        "mfl": 66,
+        "espn": 80
+      },
+      "medianAdp": 73,
+      "bestAdp": 66,
+      "worstAdp": 80,
+      "adpSpread": 14
     },
     {
       "id": "17102",
@@ -953,13 +938,28 @@
       "team": "IND",
       "adp": {
         "sleeper": null,
-        "mfl": 99.14,
+        "mfl": 94.57,
         "espn": 51
       },
-      "medianAdp": 75,
+      "medianAdp": 73,
       "bestAdp": 51,
-      "worstAdp": 99.14,
-      "adpSpread": 48.14
+      "worstAdp": 94.57,
+      "adpSpread": 43.56999999999999
+    },
+    {
+      "id": "16627",
+      "name": "Ladd McConkey",
+      "position": "WR",
+      "team": "LAC",
+      "adp": {
+        "sleeper": null,
+        "mfl": 102.5,
+        "espn": 47
+      },
+      "medianAdp": 75,
+      "bestAdp": 47,
+      "worstAdp": 102.5,
+      "adpSpread": 55.5
     },
     {
       "id": "11675",
@@ -968,13 +968,13 @@
       "team": "LAR",
       "adp": {
         "sleeper": null,
-        "mfl": 120.43,
+        "mfl": 120,
         "espn": 31
       },
       "medianAdp": 76,
       "bestAdp": 31,
-      "worstAdp": 120.43,
-      "adpSpread": 89.43
+      "worstAdp": 120,
+      "adpSpread": 89
     },
     {
       "id": "3294",
@@ -983,13 +983,13 @@
       "team": "DAL",
       "adp": {
         "sleeper": 76.1,
-        "mfl": 62.62,
+        "mfl": 56.77,
         "espn": 95
       },
       "medianAdp": 76.1,
-      "bestAdp": 62.62,
+      "bestAdp": 56.77,
       "worstAdp": 95,
-      "adpSpread": 32.38
+      "adpSpread": 38.23
     },
     {
       "id": "13299",
@@ -998,13 +998,13 @@
       "team": "SF",
       "adp": {
         "sleeper": null,
-        "mfl": 34.33,
+        "mfl": 34.6,
         "espn": 122
       },
       "medianAdp": 78,
-      "bestAdp": 34.33,
+      "bestAdp": 34.6,
       "worstAdp": 122,
-      "adpSpread": 87.67
+      "adpSpread": 87.4
     },
     {
       "id": "11671",
@@ -1013,28 +1013,13 @@
       "team": "SF",
       "adp": {
         "sleeper": null,
-        "mfl": 69.5,
+        "mfl": 68.33,
         "espn": 87
       },
       "medianAdp": 78,
-      "bestAdp": 69.5,
+      "bestAdp": 68.33,
       "worstAdp": 87,
-      "adpSpread": 17.5
-    },
-    {
-      "id": "7611",
-      "name": "Rhamondre Stevenson",
-      "position": "RB",
-      "team": "NE",
-      "adp": {
-        "sleeper": 78.4,
-        "mfl": 83.5,
-        "espn": 69
-      },
-      "medianAdp": 78.4,
-      "bestAdp": 69,
-      "worstAdp": 83.5,
-      "adpSpread": 14.5
+      "adpSpread": 18.67
     },
     {
       "id": "17103",
@@ -1043,58 +1028,28 @@
       "team": "CLE",
       "adp": {
         "sleeper": null,
-        "mfl": 80.67,
+        "mfl": 77.62,
         "espn": 79
       },
-      "medianAdp": 80,
-      "bestAdp": 79,
-      "worstAdp": 80.67,
-      "adpSpread": 1.6700000000000017
+      "medianAdp": 78,
+      "bestAdp": 77.62,
+      "worstAdp": 79,
+      "adpSpread": 1.3799999999999955
     },
     {
-      "id": "13630",
-      "name": "Courtland Sutton",
-      "position": "WR",
-      "team": "DEN",
-      "adp": {
-        "sleeper": null,
-        "mfl": 104,
-        "espn": 55
-      },
-      "medianAdp": 80,
-      "bestAdp": 55,
-      "worstAdp": 104,
-      "adpSpread": 49
-    },
-    {
-      "id": "15284",
-      "name": "Jaylen Waddle",
-      "position": "WR",
-      "team": "DEN",
-      "adp": {
-        "sleeper": null,
-        "mfl": 108.88,
-        "espn": 52
-      },
-      "medianAdp": 80,
-      "bestAdp": 52,
-      "worstAdp": 108.88,
-      "adpSpread": 56.879999999999995
-    },
-    {
-      "id": "7594",
-      "name": "Chuba Hubbard",
+      "id": "7611",
+      "name": "Rhamondre Stevenson",
       "position": "RB",
-      "team": "CAR",
+      "team": "NE",
       "adp": {
-        "sleeper": 80.8,
-        "mfl": 41.55,
-        "espn": 131
+        "sleeper": 78.4,
+        "mfl": 91.38,
+        "espn": 69
       },
-      "medianAdp": 80.8,
-      "bestAdp": 41.55,
-      "worstAdp": 131,
-      "adpSpread": 89.45
+      "medianAdp": 78.4,
+      "bestAdp": 69,
+      "worstAdp": 91.38,
+      "adpSpread": 22.379999999999995
     },
     {
       "id": "14102",
@@ -1103,13 +1058,43 @@
       "team": "PIT",
       "adp": {
         "sleeper": null,
-        "mfl": 89.33,
+        "mfl": 87,
         "espn": 73
       },
-      "medianAdp": 81,
+      "medianAdp": 80,
       "bestAdp": 73,
-      "worstAdp": 89.33,
-      "adpSpread": 16.33
+      "worstAdp": 87,
+      "adpSpread": 14
+    },
+    {
+      "id": "7594",
+      "name": "Chuba Hubbard",
+      "position": "RB",
+      "team": "CAR",
+      "adp": {
+        "sleeper": 80.8,
+        "mfl": 44.57,
+        "espn": 131
+      },
+      "medianAdp": 80.8,
+      "bestAdp": 44.57,
+      "worstAdp": 131,
+      "adpSpread": 86.43
+    },
+    {
+      "id": "6797",
+      "name": "Justin Herbert",
+      "position": "QB",
+      "team": "LAC",
+      "adp": {
+        "sleeper": 83.2,
+        "mfl": 70.4,
+        "espn": 111
+      },
+      "medianAdp": 83.2,
+      "bestAdp": 70.4,
+      "worstAdp": 111,
+      "adpSpread": 40.599999999999994
     },
     {
       "id": "5967",
@@ -1118,13 +1103,28 @@
       "team": "TEN",
       "adp": {
         "sleeper": 83.7,
-        "mfl": 55.17,
+        "mfl": 57.7,
         "espn": 117
       },
       "medianAdp": 83.7,
-      "bestAdp": 55.17,
+      "bestAdp": 57.7,
       "worstAdp": 117,
-      "adpSpread": 61.83
+      "adpSpread": 59.3
+    },
+    {
+      "id": "15284",
+      "name": "Jaylen Waddle",
+      "position": "WR",
+      "team": "DEN",
+      "adp": {
+        "sleeper": null,
+        "mfl": 115.83,
+        "espn": 52
+      },
+      "medianAdp": 84,
+      "bestAdp": 52,
+      "worstAdp": 115.83,
+      "adpSpread": 63.83
     },
     {
       "id": "7021",
@@ -1133,13 +1133,13 @@
       "team": "PIT",
       "adp": {
         "sleeper": 86,
-        "mfl": 93.57,
+        "mfl": 92.6,
         "espn": 68
       },
       "medianAdp": 86,
       "bestAdp": 68,
-      "worstAdp": 93.57,
-      "adpSpread": 25.569999999999993
+      "worstAdp": 92.6,
+      "adpSpread": 24.599999999999994
     },
     {
       "id": "12529",
@@ -1178,58 +1178,13 @@
       "team": "JAX",
       "adp": {
         "sleeper": 102.5,
-        "mfl": 34.69,
+        "mfl": 30.85,
         "espn": 93
       },
       "medianAdp": 93,
-      "bestAdp": 34.69,
+      "bestAdp": 30.85,
       "worstAdp": 102.5,
-      "adpSpread": 67.81
-    },
-    {
-      "id": "5850",
-      "name": "Josh Jacobs",
-      "position": "RB",
-      "team": "GB",
-      "adp": {
-        "sleeper": 51.4,
-        "mfl": 93.38,
-        "espn": 120
-      },
-      "medianAdp": 93.38,
-      "bestAdp": 51.4,
-      "worstAdp": 120,
-      "adpSpread": 68.6
-    },
-    {
-      "id": "16614",
-      "name": "Marvin Harrison Jr.",
-      "position": "WR",
-      "team": "HOU",
-      "adp": {
-        "sleeper": null,
-        "mfl": 113.29,
-        "espn": 74
-      },
-      "medianAdp": 94,
-      "bestAdp": 74,
-      "worstAdp": 113.29,
-      "adpSpread": 39.290000000000006
-    },
-    {
-      "id": "421",
-      "name": "Matthew Stafford",
-      "position": "QB",
-      "team": "LAR",
-      "adp": {
-        "sleeper": 94.9,
-        "mfl": 88.67,
-        "espn": 102
-      },
-      "medianAdp": 94.9,
-      "bestAdp": 88.67,
-      "worstAdp": 102,
-      "adpSpread": 13.329999999999998
+      "adpSpread": 71.65
     },
     {
       "id": "11244",
@@ -1238,58 +1193,28 @@
       "team": "KC",
       "adp": {
         "sleeper": null,
-        "mfl": 65.55,
+        "mfl": 63.11,
         "espn": 125
       },
-      "medianAdp": 95,
-      "bestAdp": 65.55,
+      "medianAdp": 94,
+      "bestAdp": 63.11,
       "worstAdp": 125,
-      "adpSpread": 59.45
+      "adpSpread": 61.89
     },
     {
-      "id": "15798",
-      "name": "Isaiah Likely",
-      "position": "TE",
-      "team": "NYG",
-      "adp": {
-        "sleeper": null,
-        "mfl": 49.42,
-        "espn": 143
-      },
-      "medianAdp": 96,
-      "bestAdp": 49.42,
-      "worstAdp": 143,
-      "adpSpread": 93.58
-    },
-    {
-      "id": "6797",
-      "name": "Justin Herbert",
+      "id": "421",
+      "name": "Matthew Stafford",
       "position": "QB",
-      "team": "LAC",
+      "team": "LAR",
       "adp": {
-        "sleeper": 83.2,
-        "mfl": null,
-        "espn": 111
+        "sleeper": 94.9,
+        "mfl": 93.25,
+        "espn": 102
       },
-      "medianAdp": 97,
-      "bestAdp": 83.2,
-      "worstAdp": 111,
-      "adpSpread": 27.799999999999997
-    },
-    {
-      "id": "11563",
-      "name": "Bo Nix",
-      "position": "QB",
-      "team": "DEN",
-      "adp": {
-        "sleeper": 116.9,
-        "mfl": 83.45,
-        "espn": 97
-      },
-      "medianAdp": 97,
-      "bestAdp": 83.45,
-      "worstAdp": 116.9,
-      "adpSpread": 33.45
+      "medianAdp": 94.9,
+      "bestAdp": 93.25,
+      "worstAdp": 102,
+      "adpSpread": 8.75
     },
     {
       "id": "15329",
@@ -1298,13 +1223,58 @@
       "team": "ATL",
       "adp": {
         "sleeper": null,
-        "mfl": 115.71,
+        "mfl": 113.17,
         "espn": 78
       },
-      "medianAdp": 97,
+      "medianAdp": 96,
       "bestAdp": 78,
-      "worstAdp": 115.71,
-      "adpSpread": 37.709999999999994
+      "worstAdp": 113.17,
+      "adpSpread": 35.17
+    },
+    {
+      "id": "16614",
+      "name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "team": "HOU",
+      "adp": {
+        "sleeper": null,
+        "mfl": 118.8,
+        "espn": 74
+      },
+      "medianAdp": 96,
+      "bestAdp": 74,
+      "worstAdp": 118.8,
+      "adpSpread": 44.8
+    },
+    {
+      "id": "11563",
+      "name": "Bo Nix",
+      "position": "QB",
+      "team": "DEN",
+      "adp": {
+        "sleeper": 116.9,
+        "mfl": 81.45,
+        "espn": 97
+      },
+      "medianAdp": 97,
+      "bestAdp": 81.45,
+      "worstAdp": 116.9,
+      "adpSpread": 35.45
+    },
+    {
+      "id": "15798",
+      "name": "Isaiah Likely",
+      "position": "TE",
+      "team": "NYG",
+      "adp": {
+        "sleeper": null,
+        "mfl": 50.4,
+        "espn": 143
+      },
+      "medianAdp": 97,
+      "bestAdp": 50.4,
+      "worstAdp": 143,
+      "adpSpread": 92.6
     },
     {
       "id": "8183",
@@ -1313,28 +1283,13 @@
       "team": "SF",
       "adp": {
         "sleeper": 122.3,
-        "mfl": 38.38,
+        "mfl": 34.15,
         "espn": 99
       },
       "medianAdp": 99,
-      "bestAdp": 38.38,
+      "bestAdp": 34.15,
       "worstAdp": 122.3,
-      "adpSpread": 83.91999999999999
-    },
-    {
-      "id": "16222",
-      "name": "Tucker Kraft",
-      "position": "TE",
-      "team": "GB",
-      "adp": {
-        "sleeper": null,
-        "mfl": 77.17,
-        "espn": 123
-      },
-      "medianAdp": 100,
-      "bestAdp": 77.17,
-      "worstAdp": 123,
-      "adpSpread": 45.83
+      "adpSpread": 88.15
     },
     {
       "id": "11586",
@@ -1343,28 +1298,28 @@
       "team": "LAR",
       "adp": {
         "sleeper": 100.3,
-        "mfl": 73.17,
+        "mfl": 69.31,
         "espn": 148
       },
       "medianAdp": 100.3,
-      "bestAdp": 73.17,
+      "bestAdp": 69.31,
       "worstAdp": 148,
-      "adpSpread": 74.83
+      "adpSpread": 78.69
     },
     {
-      "id": "16186",
-      "name": "Jordan Addison",
-      "position": "WR",
-      "team": "MIN",
+      "id": "16222",
+      "name": "Tucker Kraft",
+      "position": "TE",
+      "team": "GB",
       "adp": {
         "sleeper": null,
-        "mfl": 113.33,
-        "espn": 91
+        "mfl": 78.1,
+        "espn": 123
       },
-      "medianAdp": 102,
-      "bestAdp": 91,
-      "worstAdp": 113.33,
-      "adpSpread": 22.33
+      "medianAdp": 101,
+      "bestAdp": 78.1,
+      "worstAdp": 123,
+      "adpSpread": 44.900000000000006
     },
     {
       "id": "6806",
@@ -1397,19 +1352,19 @@
       "adpSpread": 18.099999999999994
     },
     {
-      "id": "16618",
-      "name": "Brian Thomas Jr.",
-      "position": "WR",
-      "team": "JAC",
+      "id": "16213",
+      "name": "Dalton Kincaid",
+      "position": "TE",
+      "team": "BUF",
       "adp": {
         "sleeper": null,
-        "mfl": 125.2,
-        "espn": 89
+        "mfl": 78.62,
+        "espn": 136
       },
       "medianAdp": 107,
-      "bestAdp": 89,
-      "worstAdp": 125.2,
-      "adpSpread": 36.2
+      "bestAdp": 78.62,
+      "worstAdp": 136,
+      "adpSpread": 57.379999999999995
     },
     {
       "id": "12534",
@@ -1418,13 +1373,13 @@
       "team": "CHI",
       "adp": {
         "sleeper": 107.7,
-        "mfl": 94,
+        "mfl": 91.5,
         "espn": 121
       },
       "medianAdp": 107.7,
-      "bestAdp": 94,
+      "bestAdp": 91.5,
       "worstAdp": 121,
-      "adpSpread": 27
+      "adpSpread": 29.5
     },
     {
       "id": "12186",
@@ -1433,58 +1388,13 @@
       "team": "WAS",
       "adp": {
         "sleeper": null,
-        "mfl": 64.42,
+        "mfl": 65.1,
         "espn": 152
       },
-      "medianAdp": 108,
-      "bestAdp": 64.42,
+      "medianAdp": 109,
+      "bestAdp": 65.1,
       "worstAdp": 152,
-      "adpSpread": 87.58
-    },
-    {
-      "id": "16213",
-      "name": "Dalton Kincaid",
-      "position": "TE",
-      "team": "BUF",
-      "adp": {
-        "sleeper": null,
-        "mfl": 79.6,
-        "espn": 136
-      },
-      "medianAdp": 108,
-      "bestAdp": 79.6,
-      "worstAdp": 136,
-      "adpSpread": 56.400000000000006
-    },
-    {
-      "id": "8408",
-      "name": "Jordan Mason",
-      "position": "RB",
-      "team": "MIN",
-      "adp": {
-        "sleeper": 109.4,
-        "mfl": 90.4,
-        "espn": 142
-      },
-      "medianAdp": 109.4,
-      "bestAdp": 90.4,
-      "worstAdp": 142,
-      "adpSpread": 51.599999999999994
-    },
-    {
-      "id": "15761",
-      "name": "Khalil Shakir",
-      "position": "WR",
-      "team": "BUF",
-      "adp": {
-        "sleeper": null,
-        "mfl": 109.86,
-        "espn": 110
-      },
-      "medianAdp": 110,
-      "bestAdp": 109.86,
-      "worstAdp": 110,
-      "adpSpread": 0.14000000000000057
+      "adpSpread": 86.9
     },
     {
       "id": "4046",
@@ -1493,28 +1403,43 @@
       "team": "KC",
       "adp": {
         "sleeper": 110.2,
-        "mfl": 53.69,
+        "mfl": 48,
         "espn": 113
       },
       "medianAdp": 110.2,
-      "bestAdp": 53.69,
+      "bestAdp": 48,
       "worstAdp": 113,
-      "adpSpread": 59.31
+      "adpSpread": 65
     },
     {
-      "id": "14127",
-      "name": "Jakobi Meyers",
+      "id": "5850",
+      "name": "Josh Jacobs",
+      "position": "RB",
+      "team": "GB",
+      "adp": {
+        "sleeper": 51.4,
+        "mfl": 110.5,
+        "espn": 120
+      },
+      "medianAdp": 110.5,
+      "bestAdp": 51.4,
+      "worstAdp": 120,
+      "adpSpread": 68.6
+    },
+    {
+      "id": "15761",
+      "name": "Khalil Shakir",
       "position": "WR",
-      "team": "JAC",
+      "team": "BUF",
       "adp": {
         "sleeper": null,
-        "mfl": 120.5,
-        "espn": 107
+        "mfl": 114.4,
+        "espn": 110
       },
-      "medianAdp": 114,
-      "bestAdp": 107,
-      "worstAdp": 120.5,
-      "adpSpread": 13.5
+      "medianAdp": 112,
+      "bestAdp": 110,
+      "worstAdp": 114.4,
+      "adpSpread": 4.400000000000006
     },
     {
       "id": "17501",
@@ -1523,13 +1448,13 @@
       "team": "CLE",
       "adp": {
         "sleeper": null,
-        "mfl": 97,
+        "mfl": 89.38,
         "espn": 139
       },
-      "medianAdp": 118,
-      "bestAdp": 97,
+      "medianAdp": 114,
+      "bestAdp": 89.38,
       "worstAdp": 139,
-      "adpSpread": 42
+      "adpSpread": 49.620000000000005
     },
     {
       "id": "7567",
@@ -1562,19 +1487,19 @@
       "adpSpread": 14.599999999999994
     },
     {
-      "id": "13674",
-      "name": "Dallas Goedert",
-      "position": "TE",
-      "team": "PHI",
+      "id": "8408",
+      "name": "Jordan Mason",
+      "position": "RB",
+      "team": "MIN",
       "adp": {
-        "sleeper": null,
-        "mfl": 123.6,
-        "espn": 124
+        "sleeper": 109.4,
+        "mfl": null,
+        "espn": 142
       },
-      "medianAdp": 124,
-      "bestAdp": 123.6,
-      "worstAdp": 124,
-      "adpSpread": 0.4000000000000057
+      "medianAdp": 126,
+      "bestAdp": 109.4,
+      "worstAdp": 142,
+      "adpSpread": 32.599999999999994
     },
     {
       "id": "16809",
@@ -1583,13 +1508,28 @@
       "team": "CAR",
       "adp": {
         "sleeper": null,
-        "mfl": 95.36,
+        "mfl": 93.18,
         "espn": 159
       },
-      "medianAdp": 127,
-      "bestAdp": 95.36,
+      "medianAdp": 126,
+      "bestAdp": 93.18,
       "worstAdp": 159,
-      "adpSpread": 63.64
+      "adpSpread": 65.82
+    },
+    {
+      "id": "16187",
+      "name": "Josh Downs",
+      "position": "WR",
+      "team": "KC",
+      "adp": {
+        "sleeper": null,
+        "mfl": 101.83,
+        "espn": 153
+      },
+      "medianAdp": 127,
+      "bestAdp": 101.83,
+      "worstAdp": 153,
+      "adpSpread": 51.17
     },
     {
       "id": "4199",
@@ -1598,13 +1538,13 @@
       "team": "MIN",
       "adp": {
         "sleeper": 127.9,
-        "mfl": 104.5,
+        "mfl": 119.67,
         "espn": 149
       },
       "medianAdp": 127.9,
-      "bestAdp": 104.5,
+      "bestAdp": 119.67,
       "worstAdp": 149,
-      "adpSpread": 44.5
+      "adpSpread": 29.33
     },
     {
       "id": "12489",
@@ -1628,28 +1568,13 @@
       "team": "SF",
       "adp": {
         "sleeper": null,
-        "mfl": 106.38,
+        "mfl": 99.83,
         "espn": 156
       },
-      "medianAdp": 131,
-      "bestAdp": 106.38,
+      "medianAdp": 128,
+      "bestAdp": 99.83,
       "worstAdp": 156,
-      "adpSpread": 49.620000000000005
-    },
-    {
-      "id": "16187",
-      "name": "Josh Downs",
-      "position": "WR",
-      "team": "KC",
-      "adp": {
-        "sleeper": null,
-        "mfl": 109.57,
-        "espn": 153
-      },
-      "medianAdp": 131,
-      "bestAdp": 109.57,
-      "worstAdp": 153,
-      "adpSpread": 43.43000000000001
+      "adpSpread": 56.17
     },
     {
       "id": "3163",
@@ -1658,13 +1583,13 @@
       "team": "DET",
       "adp": {
         "sleeper": 131.2,
-        "mfl": 43.5,
+        "mfl": 44.5,
         "espn": 168
       },
       "medianAdp": 131.2,
-      "bestAdp": 43.5,
+      "bestAdp": 44.5,
       "worstAdp": 168,
-      "adpSpread": 124.5
+      "adpSpread": 123.5
     },
     {
       "id": "11581",
@@ -1682,64 +1607,19 @@
       "adpSpread": 9
     },
     {
-      "id": "8136",
-      "name": "Rachaad White",
-      "position": "RB",
-      "team": "WAS",
-      "adp": {
-        "sleeper": 139.3,
-        "mfl": 90.75,
-        "espn": 150
-      },
-      "medianAdp": 139.3,
-      "bestAdp": 90.75,
-      "worstAdp": 150,
-      "adpSpread": 59.25
-    },
-    {
-      "id": "10219",
-      "name": "Chris Rodriguez Jr.",
-      "position": "RB",
-      "team": "JAX",
-      "adp": {
-        "sleeper": 142.3,
-        "mfl": 119.86,
-        "espn": 174
-      },
-      "medianAdp": 142.3,
-      "bestAdp": 119.86,
-      "worstAdp": 174,
-      "adpSpread": 54.14
-    },
-    {
-      "id": "14138",
-      "name": "T.J. Hockenson",
-      "position": "TE",
-      "team": "MIN",
+      "id": "17498",
+      "name": "Jordyn Tyson",
+      "position": "WR",
+      "team": "NO",
       "adp": {
         "sleeper": null,
-        "mfl": 78.11,
-        "espn": 207
+        "mfl": 78.14,
+        "espn": 195
       },
-      "medianAdp": 143,
-      "bestAdp": 78.11,
-      "worstAdp": 207,
-      "adpSpread": 128.89
-    },
-    {
-      "id": "8132",
-      "name": "Tyler Allgeier",
-      "position": "RB",
-      "team": "ARI",
-      "adp": {
-        "sleeper": 143.2,
-        "mfl": 78.75,
-        "espn": 200
-      },
-      "medianAdp": 143.2,
-      "bestAdp": 78.75,
-      "worstAdp": 200,
-      "adpSpread": 121.25
+      "medianAdp": 137,
+      "bestAdp": 78.14,
+      "worstAdp": 195,
+      "adpSpread": 116.86
     },
     {
       "id": "17500",
@@ -1748,13 +1628,73 @@
       "team": "CLE",
       "adp": {
         "sleeper": null,
-        "mfl": 108.43,
+        "mfl": 94.71,
         "espn": 180
       },
-      "medianAdp": 144,
-      "bestAdp": 108.43,
+      "medianAdp": 137,
+      "bestAdp": 94.71,
       "worstAdp": 180,
-      "adpSpread": 71.57
+      "adpSpread": 85.29
+    },
+    {
+      "id": "8136",
+      "name": "Rachaad White",
+      "position": "RB",
+      "team": "WAS",
+      "adp": {
+        "sleeper": 139.3,
+        "mfl": 91.5,
+        "espn": 150
+      },
+      "medianAdp": 139.3,
+      "bestAdp": 91.5,
+      "worstAdp": 150,
+      "adpSpread": 58.5
+    },
+    {
+      "id": "10219",
+      "name": "Chris Rodriguez Jr.",
+      "position": "RB",
+      "team": "JAX",
+      "adp": {
+        "sleeper": 142.3,
+        "mfl": 115.33,
+        "espn": 174
+      },
+      "medianAdp": 142.3,
+      "bestAdp": 115.33,
+      "worstAdp": 174,
+      "adpSpread": 58.67
+    },
+    {
+      "id": "14138",
+      "name": "T.J. Hockenson",
+      "position": "TE",
+      "team": "MIN",
+      "adp": {
+        "sleeper": null,
+        "mfl": 79.25,
+        "espn": 207
+      },
+      "medianAdp": 143,
+      "bestAdp": 79.25,
+      "worstAdp": 207,
+      "adpSpread": 127.75
+    },
+    {
+      "id": "8132",
+      "name": "Tyler Allgeier",
+      "position": "RB",
+      "team": "ARI",
+      "adp": {
+        "sleeper": 143.2,
+        "mfl": 83.67,
+        "espn": 200
+      },
+      "medianAdp": 143.2,
+      "bestAdp": 83.67,
+      "worstAdp": 200,
+      "adpSpread": 116.33
     },
     {
       "id": "4892",
@@ -1763,28 +1703,13 @@
       "team": "TB",
       "adp": {
         "sleeper": 144.7,
-        "mfl": 133.57,
+        "mfl": 130,
         "espn": 189
       },
       "medianAdp": 144.7,
-      "bestAdp": 133.57,
+      "bestAdp": 130,
       "worstAdp": 189,
-      "adpSpread": 55.43000000000001
-    },
-    {
-      "id": "17498",
-      "name": "Jordyn Tyson",
-      "position": "WR",
-      "team": "NO",
-      "adp": {
-        "sleeper": null,
-        "mfl": 95.86,
-        "espn": 195
-      },
-      "medianAdp": 145,
-      "bestAdp": 95.86,
-      "worstAdp": 195,
-      "adpSpread": 99.14
+      "adpSpread": 59
     },
     {
       "id": "12474",
@@ -1793,43 +1718,13 @@
       "team": "HOU",
       "adp": {
         "sleeper": 146.3,
-        "mfl": 96.71,
+        "mfl": 101.17,
         "espn": 151
       },
       "medianAdp": 146.3,
-      "bestAdp": 96.71,
+      "bestAdp": 101.17,
       "worstAdp": 151,
-      "adpSpread": 54.290000000000006
-    },
-    {
-      "id": "12676",
-      "name": "Hunter Henry",
-      "position": "TE",
-      "team": "NE",
-      "adp": {
-        "sleeper": null,
-        "mfl": 154.83,
-        "espn": 144
-      },
-      "medianAdp": 149,
-      "bestAdp": 144,
-      "worstAdp": 154.83,
-      "adpSpread": 10.830000000000013
-    },
-    {
-      "id": "9753",
-      "name": "Zach Charbonnet",
-      "position": "RB",
-      "team": "SEA",
-      "adp": {
-        "sleeper": 149.4,
-        "mfl": 69,
-        "espn": 172
-      },
-      "medianAdp": 149.4,
-      "bestAdp": 69,
-      "worstAdp": 172,
-      "adpSpread": 103
+      "adpSpread": 49.83
     },
     {
       "id": "17599",
@@ -1838,28 +1733,58 @@
       "team": "MIA",
       "adp": {
         "sleeper": null,
-        "mfl": 118.83,
+        "mfl": 105,
         "espn": 188
       },
-      "medianAdp": 153,
-      "bestAdp": 118.83,
+      "medianAdp": 147,
+      "bestAdp": 105,
       "worstAdp": 188,
-      "adpSpread": 69.17
+      "adpSpread": 83
     },
     {
-      "id": "11222",
-      "name": "Keenan Allen",
-      "position": "WR",
-      "team": "SF",
+      "id": "9753",
+      "name": "Zach Charbonnet",
+      "position": "RB",
+      "team": "SEA",
+      "adp": {
+        "sleeper": 149.4,
+        "mfl": 72.29,
+        "espn": 172
+      },
+      "medianAdp": 149.4,
+      "bestAdp": 72.29,
+      "worstAdp": 172,
+      "adpSpread": 99.71
+    },
+    {
+      "id": "12676",
+      "name": "Hunter Henry",
+      "position": "TE",
+      "team": "NE",
       "adp": {
         "sleeper": null,
-        "mfl": 95.67,
-        "espn": 212
+        "mfl": 162.2,
+        "espn": 144
       },
-      "medianAdp": 154,
-      "bestAdp": 95.67,
-      "worstAdp": 212,
-      "adpSpread": 116.33
+      "medianAdp": 153,
+      "bestAdp": 144,
+      "worstAdp": 162.2,
+      "adpSpread": 18.19999999999999
+    },
+    {
+      "id": "16287",
+      "name": "Tre Tucker",
+      "position": "WR",
+      "team": "LV",
+      "adp": {
+        "sleeper": null,
+        "mfl": 113.2,
+        "espn": 196
+      },
+      "medianAdp": 155,
+      "bestAdp": 113.2,
+      "worstAdp": 196,
+      "adpSpread": 82.8
     },
     {
       "id": "5849",
@@ -1883,28 +1808,13 @@
       "team": "NYJ",
       "adp": {
         "sleeper": null,
-        "mfl": 106.75,
+        "mfl": 108.86,
         "espn": 205
       },
-      "medianAdp": 156,
-      "bestAdp": 106.75,
+      "medianAdp": 157,
+      "bestAdp": 108.86,
       "worstAdp": 205,
-      "adpSpread": 98.25
-    },
-    {
-      "id": "16287",
-      "name": "Tre Tucker",
-      "position": "WR",
-      "team": "LV",
-      "adp": {
-        "sleeper": null,
-        "mfl": 115.43,
-        "espn": 196
-      },
-      "medianAdp": 156,
-      "bestAdp": 115.43,
-      "worstAdp": 196,
-      "adpSpread": 80.57
+      "adpSpread": 96.14
     },
     {
       "id": "6804",
@@ -1913,13 +1823,13 @@
       "team": "GB",
       "adp": {
         "sleeper": 158.5,
-        "mfl": 62.31,
+        "mfl": 53.69,
         "espn": 273
       },
       "medianAdp": 158.5,
-      "bestAdp": 62.31,
+      "bestAdp": 53.69,
       "worstAdp": 273,
-      "adpSpread": 210.69
+      "adpSpread": 219.31
     },
     {
       "id": "13305",
@@ -1958,13 +1868,13 @@
       "team": "NO",
       "adp": {
         "sleeper": 181,
-        "mfl": 65.75,
+        "mfl": 66.73,
         "espn": 164
       },
       "medianAdp": 164,
-      "bestAdp": 65.75,
+      "bestAdp": 66.73,
       "worstAdp": 181,
-      "adpSpread": 115.25
+      "adpSpread": 114.27
     },
     {
       "id": "13345",
@@ -1973,13 +1883,13 @@
       "team": "DEN",
       "adp": {
         "sleeper": 164.8,
-        "mfl": 52.43,
+        "mfl": 51.21,
         "espn": 204
       },
       "medianAdp": 164.8,
-      "bestAdp": 52.43,
+      "bestAdp": 51.21,
       "worstAdp": 204,
-      "adpSpread": 151.57
+      "adpSpread": 152.79
     },
     {
       "id": "9508",
@@ -2003,13 +1913,43 @@
       "team": "HOU",
       "adp": {
         "sleeper": null,
-        "mfl": 101.5,
+        "mfl": 100.62,
         "espn": 246
       },
-      "medianAdp": 174,
-      "bestAdp": 101.5,
+      "medianAdp": 173,
+      "bestAdp": 100.62,
       "worstAdp": 246,
-      "adpSpread": 144.5
+      "adpSpread": 145.38
+    },
+    {
+      "id": "16414",
+      "name": "Brandon Aubrey",
+      "position": "K",
+      "team": "DAL",
+      "adp": {
+        "sleeper": null,
+        "mfl": 108.88,
+        "espn": 240
+      },
+      "medianAdp": 174,
+      "bestAdp": 108.88,
+      "worstAdp": 240,
+      "adpSpread": 131.12
+    },
+    {
+      "id": "16680",
+      "name": "Cam Little",
+      "position": "K",
+      "team": "JAC",
+      "adp": {
+        "sleeper": null,
+        "mfl": 99.25,
+        "espn": 250
+      },
+      "medianAdp": 175,
+      "bestAdp": 99.25,
+      "worstAdp": 250,
+      "adpSpread": 150.75
     },
     {
       "id": "8154",
@@ -2027,49 +1967,19 @@
       "adpSpread": 5.300000000000011
     },
     {
-      "id": "16414",
-      "name": "Brandon Aubrey",
-      "position": "K",
-      "team": "DAL",
-      "adp": {
-        "sleeper": null,
-        "mfl": 112.4,
-        "espn": 240
-      },
-      "medianAdp": 176,
-      "bestAdp": 112.4,
-      "worstAdp": 240,
-      "adpSpread": 127.6
-    },
-    {
-      "id": "16680",
-      "name": "Cam Little",
-      "position": "K",
-      "team": "JAC",
-      "adp": {
-        "sleeper": null,
-        "mfl": 104.3,
-        "espn": 250
-      },
-      "medianAdp": 177,
-      "bestAdp": 104.3,
-      "worstAdp": 250,
-      "adpSpread": 145.7
-    },
-    {
       "id": "12437",
       "name": "Jason Myers",
       "position": "K",
       "team": "SEA",
       "adp": {
         "sleeper": null,
-        "mfl": 122.56,
+        "mfl": 119,
         "espn": 242
       },
-      "medianAdp": 182,
-      "bestAdp": 122.56,
+      "medianAdp": 181,
+      "bestAdp": 119,
       "worstAdp": 242,
-      "adpSpread": 119.44
+      "adpSpread": 123
     },
     {
       "id": "17059",
@@ -2078,13 +1988,28 @@
       "team": "MIA",
       "adp": {
         "sleeper": null,
-        "mfl": 57.5,
+        "mfl": 59.4,
         "espn": 308
       },
-      "medianAdp": 183,
-      "bestAdp": 57.5,
+      "medianAdp": 184,
+      "bestAdp": 59.4,
       "worstAdp": 308,
-      "adpSpread": 250.5
+      "adpSpread": 248.6
+    },
+    {
+      "id": "13719",
+      "name": "Eddy Pineiro",
+      "position": "K",
+      "team": "SF",
+      "adp": {
+        "sleeper": null,
+        "mfl": 120.17,
+        "espn": 248
+      },
+      "medianAdp": 184,
+      "bestAdp": 120.17,
+      "worstAdp": 248,
+      "adpSpread": 127.83
     },
     {
       "id": "5870",
@@ -2108,58 +2033,13 @@
       "team": "DET",
       "adp": {
         "sleeper": null,
-        "mfl": 124.12,
+        "mfl": 118.67,
         "espn": 252
       },
-      "medianAdp": 188,
-      "bestAdp": 124.12,
+      "medianAdp": 185,
+      "bestAdp": 118.67,
       "worstAdp": 252,
-      "adpSpread": 127.88
-    },
-    {
-      "id": "13719",
-      "name": "Eddy Pineiro",
-      "position": "K",
-      "team": "SF",
-      "adp": {
-        "sleeper": null,
-        "mfl": 129.12,
-        "espn": 248
-      },
-      "medianAdp": 189,
-      "bestAdp": 129.12,
-      "worstAdp": 248,
-      "adpSpread": 118.88
-    },
-    {
-      "id": "16681",
-      "name": "Will Reichard",
-      "position": "K",
-      "team": "MIN",
-      "adp": {
-        "sleeper": null,
-        "mfl": 125,
-        "espn": 259
-      },
-      "medianAdp": 192,
-      "bestAdp": 125,
-      "worstAdp": 259,
-      "adpSpread": 134
-    },
-    {
-      "id": "17503",
-      "name": "Germie Bernard",
-      "position": "WR",
-      "team": "PIT",
-      "adp": {
-        "sleeper": null,
-        "mfl": 102.6,
-        "espn": 287
-      },
-      "medianAdp": 195,
-      "bestAdp": 102.6,
-      "worstAdp": 287,
-      "adpSpread": 184.4
+      "adpSpread": 133.32999999999998
     },
     {
       "id": "17485",
@@ -2168,13 +2048,28 @@
       "team": "SF",
       "adp": {
         "sleeper": null,
-        "mfl": 121,
+        "mfl": 118.5,
         "espn": 269
       },
-      "medianAdp": 195,
-      "bestAdp": 121,
+      "medianAdp": 194,
+      "bestAdp": 118.5,
       "worstAdp": 269,
-      "adpSpread": 148
+      "adpSpread": 150.5
+    },
+    {
+      "id": "16681",
+      "name": "Will Reichard",
+      "position": "K",
+      "team": "MIN",
+      "adp": {
+        "sleeper": null,
+        "mfl": 129.5,
+        "espn": 259
+      },
+      "medianAdp": 194,
+      "bestAdp": 129.5,
+      "worstAdp": 259,
+      "adpSpread": 129.5
     },
     {
       "id": "9758",
@@ -2183,13 +2078,13 @@
       "team": "HOU",
       "adp": {
         "sleeper": 199.6,
-        "mfl": 74.08,
+        "mfl": 66.75,
         "espn": 276
       },
       "medianAdp": 199.6,
-      "bestAdp": 74.08,
+      "bestAdp": 66.75,
       "worstAdp": 276,
-      "adpSpread": 201.92000000000002
+      "adpSpread": 209.25
     },
     {
       "id": "8161",
@@ -2207,34 +2102,19 @@
       "adpSpread": 15.199999999999989
     },
     {
-      "id": "13354",
-      "name": "Harrison Butker",
-      "position": "K",
-      "team": "KC",
-      "adp": {
-        "sleeper": null,
-        "mfl": 151.8,
-        "espn": 249
-      },
-      "medianAdp": 200,
-      "bestAdp": 151.8,
-      "worstAdp": 249,
-      "adpSpread": 97.19999999999999
-    },
-    {
       "id": "13269",
       "name": "Fernando Mendoza",
       "position": "QB",
       "team": "LV",
       "adp": {
         "sleeper": 201,
-        "mfl": 102.8,
+        "mfl": 62.83,
         "espn": 382
       },
       "medianAdp": 201,
-      "bestAdp": 102.8,
+      "bestAdp": 62.83,
       "worstAdp": 382,
-      "adpSpread": 279.2
+      "adpSpread": 319.17
     },
     {
       "id": "11945",
@@ -2243,28 +2123,13 @@
       "team": "CHI",
       "adp": {
         "sleeper": null,
-        "mfl": 156.83,
+        "mfl": 147.8,
         "espn": 256
       },
-      "medianAdp": 206,
-      "bestAdp": 156.83,
+      "medianAdp": 202,
+      "bestAdp": 147.8,
       "worstAdp": 256,
-      "adpSpread": 99.16999999999999
-    },
-    {
-      "id": "16684",
-      "name": "Malik Washington",
-      "position": "WR",
-      "team": "MIA",
-      "adp": {
-        "sleeper": null,
-        "mfl": 114.6,
-        "espn": 305
-      },
-      "medianAdp": 210,
-      "bestAdp": 114.6,
-      "worstAdp": 305,
-      "adpSpread": 190.4
+      "adpSpread": 108.19999999999999
     },
     {
       "id": "16342",
@@ -2273,13 +2138,13 @@
       "team": "NE",
       "adp": {
         "sleeper": null,
-        "mfl": 91.14,
+        "mfl": 80.2,
         "espn": 331
       },
-      "medianAdp": 211,
-      "bestAdp": 91.14,
+      "medianAdp": 206,
+      "bestAdp": 80.2,
       "worstAdp": 331,
-      "adpSpread": 239.86
+      "adpSpread": 250.8
     },
     {
       "id": "4035",
@@ -2303,13 +2168,13 @@
       "team": "HOU",
       "adp": {
         "sleeper": null,
-        "mfl": 134.57,
+        "mfl": 137,
         "espn": 297
       },
-      "medianAdp": 216,
-      "bestAdp": 134.57,
+      "medianAdp": 217,
+      "bestAdp": 137,
       "worstAdp": 297,
-      "adpSpread": 162.43
+      "adpSpread": 160
     },
     {
       "id": "4943",
@@ -2333,28 +2198,13 @@
       "team": "KC",
       "adp": {
         "sleeper": null,
-        "mfl": 111,
+        "mfl": 107.86,
         "espn": 339
       },
-      "medianAdp": 225,
-      "bestAdp": 111,
+      "medianAdp": 223,
+      "bestAdp": 107.86,
       "worstAdp": 339,
-      "adpSpread": 228
-    },
-    {
-      "id": "17512",
-      "name": "Antonio Williams",
-      "position": "WR",
-      "team": "WAS",
-      "adp": {
-        "sleeper": null,
-        "mfl": 119.8,
-        "espn": 332
-      },
-      "medianAdp": 226,
-      "bestAdp": 119.8,
-      "worstAdp": 332,
-      "adpSpread": 212.2
+      "adpSpread": 231.14
     },
     {
       "id": "9228",
@@ -2363,13 +2213,13 @@
       "team": "CAR",
       "adp": {
         "sleeper": 226.3,
-        "mfl": 80.9,
+        "mfl": 77.82,
         "espn": 313
       },
       "medianAdp": 226.3,
-      "bestAdp": 80.9,
+      "bestAdp": 77.82,
       "worstAdp": 313,
-      "adpSpread": 232.1
+      "adpSpread": 235.18
     },
     {
       "id": "96",
@@ -2378,13 +2228,13 @@
       "team": "Unknown",
       "adp": {
         "sleeper": 228.8,
-        "mfl": 106.5,
+        "mfl": 110.6,
         "espn": 384
       },
       "medianAdp": 228.8,
-      "bestAdp": 106.5,
+      "bestAdp": 110.6,
       "worstAdp": 384,
-      "adpSpread": 277.5
+      "adpSpread": 273.4
     },
     {
       "id": "12522",
@@ -2393,13 +2243,13 @@
       "team": "TEN",
       "adp": {
         "sleeper": 229.8,
-        "mfl": 95.2,
+        "mfl": 77.17,
         "espn": 315
       },
       "medianAdp": 229.8,
-      "bestAdp": 95.2,
+      "bestAdp": 77.17,
       "worstAdp": 315,
-      "adpSpread": 219.8
+      "adpSpread": 237.82999999999998
     },
     {
       "id": "15368",
@@ -2408,13 +2258,13 @@
       "team": "CIN",
       "adp": {
         "sleeper": null,
-        "mfl": 110,
+        "mfl": 102.43,
         "espn": 362
       },
-      "medianAdp": 236,
-      "bestAdp": 110,
+      "medianAdp": 232,
+      "bestAdp": 102.43,
       "worstAdp": 362,
-      "adpSpread": 252
+      "adpSpread": 259.57
     },
     {
       "id": "10700",
@@ -2423,13 +2273,13 @@
       "team": "MIN",
       "adp": {
         "sleeper": null,
-        "mfl": 70.33,
+        "mfl": 69.25,
         "espn": 429
       },
-      "medianAdp": 250,
-      "bestAdp": 70.33,
+      "medianAdp": 249,
+      "bestAdp": 69.25,
       "worstAdp": 429,
-      "adpSpread": 358.67
+      "adpSpread": 359.75
     },
     {
       "id": "13672",
@@ -2438,28 +2288,13 @@
       "team": "CIN",
       "adp": {
         "sleeper": null,
-        "mfl": 87,
+        "mfl": 90.67,
         "espn": 416
       },
-      "medianAdp": 252,
-      "bestAdp": 87,
+      "medianAdp": 253,
+      "bestAdp": 90.67,
       "worstAdp": 416,
-      "adpSpread": 329
-    },
-    {
-      "id": "11150",
-      "name": "Geno Smith",
-      "position": "QB",
-      "team": "NYJ",
-      "adp": {
-        "sleeper": null,
-        "mfl": 131.2,
-        "espn": 378
-      },
-      "medianAdp": 255,
-      "bestAdp": 131.2,
-      "worstAdp": 378,
-      "adpSpread": 246.8
+      "adpSpread": 325.33
     },
     {
       "id": "3257",
@@ -2483,13 +2318,13 @@
       "team": "BUF",
       "adp": {
         "sleeper": null,
-        "mfl": 101.11,
+        "mfl": 92.5,
         "espn": 490
       },
-      "medianAdp": 296,
-      "bestAdp": 101.11,
+      "medianAdp": 291,
+      "bestAdp": 92.5,
       "worstAdp": 490,
-      "adpSpread": 388.89
+      "adpSpread": 397.5
     },
     {
       "id": "6768",
@@ -3035,7 +2870,7 @@
       "id": "11851",
       "name": "Carter Bradley",
       "position": "QB",
-      "team": "Unknown",
+      "team": "JAX",
       "adp": {
         "sleeper": 406,
         "mfl": null,
@@ -4535,7 +4370,7 @@
       "id": "4464",
       "name": "Nick Mullens",
       "position": "QB",
-      "team": "JAX",
+      "team": "SEA",
       "adp": {
         "sleeper": 660,
         "mfl": null,
@@ -5798,12 +5633,12 @@
       "team": "BUF",
       "adp": {
         "sleeper": null,
-        "mfl": 58.36,
+        "mfl": 59.44,
         "espn": null
       },
       "medianAdp": null,
-      "bestAdp": 58.36,
-      "worstAdp": 58.36,
+      "bestAdp": 59.44,
+      "worstAdp": 59.44,
       "adpSpread": null
     },
     {
@@ -5837,6 +5672,21 @@
       "adpSpread": null
     },
     {
+      "id": "wr_courtland_sutton",
+      "name": "Courtland Sutton",
+      "position": "WR",
+      "team": "MIA",
+      "adp": {
+        "sleeper": null,
+        "mfl": null,
+        "espn": 55
+      },
+      "medianAdp": null,
+      "bestAdp": 55,
+      "worstAdp": 55,
+      "adpSpread": null
+    },
+    {
       "id": "wr_alec_pierce",
       "name": "Alec Pierce",
       "position": "WR",
@@ -5864,6 +5714,36 @@
       "medianAdp": null,
       "bestAdp": 88,
       "worstAdp": 88,
+      "adpSpread": null
+    },
+    {
+      "id": "wr_brian_thomas_jr",
+      "name": "Brian Thomas Jr.",
+      "position": "WR",
+      "team": "JAX",
+      "adp": {
+        "sleeper": null,
+        "mfl": null,
+        "espn": 89
+      },
+      "medianAdp": null,
+      "bestAdp": 89,
+      "worstAdp": 89,
+      "adpSpread": null
+    },
+    {
+      "id": "wr_jordan_addison",
+      "name": "Jordan Addison",
+      "position": "WR",
+      "team": "MIN",
+      "adp": {
+        "sleeper": null,
+        "mfl": null,
+        "espn": 91
+      },
+      "medianAdp": null,
+      "bestAdp": 91,
+      "worstAdp": 91,
       "adpSpread": null
     },
     {
@@ -5897,6 +5777,21 @@
       "adpSpread": null
     },
     {
+      "id": "wr_jakobi_meyers",
+      "name": "Jakobi Meyers",
+      "position": "WR",
+      "team": "JAX",
+      "adp": {
+        "sleeper": null,
+        "mfl": null,
+        "espn": 107
+      },
+      "medianAdp": null,
+      "bestAdp": 107,
+      "worstAdp": 107,
+      "adpSpread": null
+    },
+    {
       "id": "wr_quentin_johnston",
       "name": "Quentin Johnston",
       "position": "WR",
@@ -5924,6 +5819,21 @@
       "medianAdp": null,
       "bestAdp": 109,
       "worstAdp": 109,
+      "adpSpread": null
+    },
+    {
+      "id": "te_dallas_goedert",
+      "name": "Dallas Goedert",
+      "position": "TE",
+      "team": "PHI",
+      "adp": {
+        "sleeper": null,
+        "mfl": null,
+        "espn": 124
+      },
+      "medianAdp": null,
+      "bestAdp": 124,
+      "worstAdp": 124,
       "adpSpread": null
     },
     {
@@ -6194,6 +6104,21 @@
       "medianAdp": null,
       "bestAdp": 206,
       "worstAdp": 206,
+      "adpSpread": null
+    },
+    {
+      "id": "wr_keenan_allen",
+      "name": "Keenan Allen",
+      "position": "WR",
+      "team": "SF",
+      "adp": {
+        "sleeper": null,
+        "mfl": null,
+        "espn": 212
+      },
+      "medianAdp": null,
+      "bestAdp": 212,
+      "worstAdp": 212,
       "adpSpread": null
     },
     {
@@ -6512,6 +6437,21 @@
       "adpSpread": null
     },
     {
+      "id": "k_harrison_butker",
+      "name": "Harrison Butker",
+      "position": "K",
+      "team": "KC",
+      "adp": {
+        "sleeper": null,
+        "mfl": null,
+        "espn": 249
+      },
+      "medianAdp": null,
+      "bestAdp": 249,
+      "worstAdp": 249,
+      "adpSpread": null
+    },
+    {
       "id": "k_tyler_loop",
       "name": "Tyler Loop",
       "position": "K",
@@ -6602,6 +6542,21 @@
       "adpSpread": null
     },
     {
+      "id": "wr_germie_bernard",
+      "name": "Germie Bernard",
+      "position": "WR",
+      "team": "SEA",
+      "adp": {
+        "sleeper": null,
+        "mfl": null,
+        "espn": 287
+      },
+      "medianAdp": null,
+      "bestAdp": 287,
+      "worstAdp": 287,
+      "adpSpread": null
+    },
+    {
       "id": "wr_tre_harris",
       "name": "Tre' Harris",
       "position": "WR",
@@ -6689,6 +6644,21 @@
       "medianAdp": null,
       "bestAdp": 304,
       "worstAdp": 304,
+      "adpSpread": null
+    },
+    {
+      "id": "wr_malik_washington",
+      "name": "Malik Washington",
+      "position": "WR",
+      "team": "MIA",
+      "adp": {
+        "sleeper": null,
+        "mfl": null,
+        "espn": 305
+      },
+      "medianAdp": null,
+      "bestAdp": 305,
+      "worstAdp": 305,
       "adpSpread": null
     },
     {
@@ -6929,6 +6899,21 @@
       "medianAdp": null,
       "bestAdp": 330,
       "worstAdp": 330,
+      "adpSpread": null
+    },
+    {
+      "id": "wr_antonio_williams",
+      "name": "Antonio Williams",
+      "position": "WR",
+      "team": "WAS",
+      "adp": {
+        "sleeper": null,
+        "mfl": null,
+        "espn": 332
+      },
+      "medianAdp": null,
+      "bestAdp": 332,
+      "worstAdp": 332,
       "adpSpread": null
     },
     {
@@ -7379,6 +7364,21 @@
       "medianAdp": null,
       "bestAdp": 377,
       "worstAdp": 377,
+      "adpSpread": null
+    },
+    {
+      "id": "qb_geno_smith",
+      "name": "Geno Smith",
+      "position": "QB",
+      "team": "NYJ",
+      "adp": {
+        "sleeper": null,
+        "mfl": null,
+        "espn": 378
+      },
+      "medianAdp": null,
+      "bestAdp": 378,
+      "worstAdp": 378,
       "adpSpread": null
     },
     {
