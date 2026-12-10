@@ -310,16 +310,6 @@
     "maxPick": 104
   },
   {
-    "id": "17075",
-    "name": "Matthew Golden",
-    "position": "WR",
-    "team": "GB",
-    "adp": 42.69,
-    "drafts": 13,
-    "minPick": 19,
-    "maxPick": 88
-  },
-  {
     "id": "15710",
     "name": "Kyren Williams",
     "position": "RB",
@@ -328,6 +318,16 @@
     "drafts": 13,
     "minPick": 14,
     "maxPick": 83
+  },
+  {
+    "id": "17075",
+    "name": "Matthew Golden",
+    "position": "WR",
+    "team": "GB",
+    "adp": 42.69,
+    "drafts": 13,
+    "minPick": 19,
+    "maxPick": 88
   },
   {
     "id": "12611",
@@ -790,16 +790,6 @@
     "maxPick": 126
   },
   {
-    "id": "11244",
-    "name": "Travis Kelce",
-    "position": "TE",
-    "team": "KC",
-    "adp": 81.45,
-    "drafts": 11,
-    "minPick": 28,
-    "maxPick": 186
-  },
-  {
     "id": "16582",
     "name": "Bo Nix",
     "position": "QB",
@@ -900,14 +890,14 @@
     "maxPick": 166
   },
   {
-    "id": "14138",
-    "name": "T.J. Hockenson",
+    "id": "11244",
+    "name": "Travis Kelce",
     "position": "TE",
-    "team": "MIN",
-    "adp": 89.3,
-    "drafts": 10,
-    "minPick": 43,
-    "maxPick": 145
+    "team": "KC",
+    "adp": 88.75,
+    "drafts": 12,
+    "minPick": 28,
+    "maxPick": 186
   },
   {
     "id": "14104",
@@ -920,16 +910,6 @@
     "maxPick": 151
   },
   {
-    "id": "13672",
-    "name": "Mike Gesicki",
-    "position": "TE",
-    "team": "CIN",
-    "adp": 90.67,
-    "drafts": 6,
-    "minPick": 51,
-    "maxPick": 142
-  },
-  {
     "id": "17102",
     "name": "Tyler Warren",
     "position": "TE",
@@ -938,6 +918,16 @@
     "drafts": 9,
     "minPick": 61,
     "maxPick": 151
+  },
+  {
+    "id": "13672",
+    "name": "Mike Gesicki",
+    "position": "TE",
+    "team": "CIN",
+    "adp": 90.67,
+    "drafts": 6,
+    "minPick": 51,
+    "maxPick": 142
   },
   {
     "id": "16809",
@@ -988,6 +978,16 @@
     "drafts": 11,
     "minPick": 27,
     "maxPick": 157
+  },
+  {
+    "id": "14138",
+    "name": "T.J. Hockenson",
+    "position": "TE",
+    "team": "MIN",
+    "adp": 95.36,
+    "drafts": 11,
+    "minPick": 43,
+    "maxPick": 156
   },
   {
     "id": "16187",
@@ -1070,16 +1070,6 @@
     "maxPick": 154
   },
   {
-    "id": "16342",
-    "name": "Demario Douglas",
-    "position": "WR",
-    "team": "NE",
-    "adp": 100.5,
-    "drafts": 6,
-    "minPick": 71,
-    "maxPick": 202
-  },
-  {
     "id": "12860",
     "name": "Ka'imi Fairbairn",
     "position": "K",
@@ -1158,16 +1148,6 @@
     "drafts": 9,
     "minPick": 74,
     "maxPick": 164
-  },
-  {
-    "id": "15721",
-    "name": "Rachaad White",
-    "position": "RB",
-    "team": "WAS",
-    "adp": 106.57,
-    "drafts": 7,
-    "minPick": 63,
-    "maxPick": 197
   },
   {
     "id": "17511",
@@ -1320,6 +1300,16 @@
     "maxPick": 139
   },
   {
+    "id": "11222",
+    "name": "Keenan Allen",
+    "position": "WR",
+    "team": "SF",
+    "adp": 115.4,
+    "drafts": 5,
+    "minPick": 74,
+    "maxPick": 236
+  },
+  {
     "id": "14071",
     "name": "David Montgomery",
     "position": "RB",
@@ -1340,6 +1330,16 @@
     "maxPick": 217
   },
   {
+    "id": "16342",
+    "name": "Demario Douglas",
+    "position": "WR",
+    "team": "NE",
+    "adp": 116.62,
+    "drafts": 8,
+    "minPick": 71,
+    "maxPick": 202
+  },
+  {
     "id": "16618",
     "name": "Brian Thomas Jr.",
     "position": "WR",
@@ -1348,6 +1348,16 @@
     "drafts": 6,
     "minPick": 82,
     "maxPick": 168
+  },
+  {
+    "id": "15721",
+    "name": "Rachaad White",
+    "position": "RB",
+    "team": "WAS",
+    "adp": 117,
+    "drafts": 8,
+    "minPick": 63,
+    "maxPick": 197
   },
   {
     "id": "17053",
@@ -1460,16 +1470,6 @@
     "maxPick": 156
   },
   {
-    "id": "16174",
-    "name": "Chris Rodriguez",
-    "position": "RB",
-    "team": "JAC",
-    "adp": 124.38,
-    "drafts": 8,
-    "minPick": 62,
-    "maxPick": 171
-  },
-  {
     "id": "11675",
     "name": "Davante Adams",
     "position": "WR",
@@ -1490,16 +1490,6 @@
     "maxPick": 164
   },
   {
-    "id": "13319",
-    "name": "Aaron Jones",
-    "position": "RB",
-    "team": "MIN",
-    "adp": 127.29,
-    "drafts": 7,
-    "minPick": 62,
-    "maxPick": 173
-  },
-  {
     "id": "14127",
     "name": "Jakobi Meyers",
     "position": "WR",
@@ -1508,6 +1498,16 @@
     "drafts": 7,
     "minPick": 99,
     "maxPick": 159
+  },
+  {
+    "id": "16174",
+    "name": "Chris Rodriguez",
+    "position": "RB",
+    "team": "JAC",
+    "adp": 129.33,
+    "drafts": 9,
+    "minPick": 62,
+    "maxPick": 171
   },
   {
     "id": "16681",
@@ -1520,6 +1520,16 @@
     "maxPick": 178
   },
   {
+    "id": "13319",
+    "name": "Aaron Jones",
+    "position": "RB",
+    "team": "MIN",
+    "adp": 132.12,
+    "drafts": 8,
+    "minPick": 62,
+    "maxPick": 173
+  },
+  {
     "id": "13674",
     "name": "Dallas Goedert",
     "position": "TE",
@@ -1528,6 +1538,16 @@
     "drafts": 5,
     "minPick": 86,
     "maxPick": 195
+  },
+  {
+    "id": "15889",
+    "name": "Chigoziem Okonkwo",
+    "position": "TE",
+    "team": "WAS",
+    "adp": 136,
+    "drafts": 5,
+    "minPick": 63,
+    "maxPick": 200
   },
   {
     "id": "17047",
@@ -1550,6 +1570,16 @@
     "maxPick": 184
   },
   {
+    "id": "15255",
+    "name": "Kenneth Gainwell",
+    "position": "RB",
+    "team": "TB",
+    "adp": 140,
+    "drafts": 5,
+    "minPick": 89,
+    "maxPick": 190
+  },
+  {
     "id": "17482",
     "name": "Mike Washington Jr.",
     "position": "RB",
@@ -1570,16 +1600,6 @@
     "maxPick": 160
   },
   {
-    "id": "11150",
-    "name": "Geno Smith",
-    "position": "QB",
-    "team": "NYJ",
-    "adp": 146,
-    "drafts": 5,
-    "minPick": 59,
-    "maxPick": 174
-  },
-  {
     "id": "11945",
     "name": "Cairo Santos",
     "position": "K",
@@ -1588,6 +1608,26 @@
     "drafts": 5,
     "minPick": 82,
     "maxPick": 170
+  },
+  {
+    "id": "11150",
+    "name": "Geno Smith",
+    "position": "QB",
+    "team": "NYJ",
+    "adp": 154.5,
+    "drafts": 6,
+    "minPick": 59,
+    "maxPick": 197
+  },
+  {
+    "id": "15331",
+    "name": "Pat Freiermuth",
+    "position": "TE",
+    "team": "PIT",
+    "adp": 157.8,
+    "drafts": 5,
+    "minPick": 112,
+    "maxPick": 183
   },
   {
     "id": "16620",
@@ -1600,12 +1640,22 @@
     "maxPick": 191
   },
   {
+    "id": "16212",
+    "name": "Michael Mayer",
+    "position": "TE",
+    "team": "LV",
+    "adp": 158.67,
+    "drafts": 6,
+    "minPick": 105,
+    "maxPick": 200
+  },
+  {
     "id": "12676",
     "name": "Hunter Henry",
     "position": "TE",
     "team": "NE",
-    "adp": 169.83,
-    "drafts": 6,
+    "adp": 169.57,
+    "drafts": 7,
     "minPick": 148,
     "maxPick": 208
   }
