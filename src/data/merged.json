@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T05:18:48.577Z",
+  "lastUpdated": "2026-12-13T03:59:45.649Z",
   "players": [
     {
       "id": "9221",
@@ -1457,21 +1457,6 @@
       "adpSpread": 21.099999999999994
     },
     {
-      "id": "8136",
-      "name": "Rachaad White",
-      "position": "RB",
-      "team": "WAS",
-      "adp": {
-        "sleeper": 139.3,
-        "mfl": null,
-        "espn": 150
-      },
-      "medianAdp": 145,
-      "bestAdp": 139.3,
-      "worstAdp": 150,
-      "adpSpread": 10.699999999999989
-    },
-    {
       "id": "12474",
       "name": "Woody Marks",
       "position": "RB",
@@ -1500,6 +1485,21 @@
       "bestAdp": 97.6,
       "worstAdp": 172,
       "adpSpread": 74.4
+    },
+    {
+      "id": "8136",
+      "name": "Rachaad White",
+      "position": "RB",
+      "team": "WAS",
+      "adp": {
+        "sleeper": 139.3,
+        "mfl": 169.2,
+        "espn": 150
+      },
+      "medianAdp": 150,
+      "bestAdp": 139.3,
+      "worstAdp": 169.2,
+      "adpSpread": 29.899999999999977
     },
     {
       "id": "5849",

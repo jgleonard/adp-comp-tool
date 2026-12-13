@@ -130,16 +130,6 @@
     "maxPick": 35
   },
   {
-    "id": "16615",
-    "name": "Malik Nabers",
-    "position": "WR",
-    "team": "NYG",
-    "adp": 23.5,
-    "drafts": 6,
-    "minPick": 14,
-    "maxPick": 45
-  },
-  {
     "id": "15715",
     "name": "James Cook",
     "position": "RB",
@@ -148,6 +138,16 @@
     "drafts": 6,
     "minPick": 10,
     "maxPick": 39
+  },
+  {
+    "id": "16615",
+    "name": "Malik Nabers",
+    "position": "WR",
+    "team": "NYG",
+    "adp": 23.5,
+    "drafts": 6,
+    "minPick": 14,
+    "maxPick": 45
   },
   {
     "id": "15794",
@@ -330,16 +330,6 @@
     "maxPick": 48
   },
   {
-    "id": "12620",
-    "name": "Dak Prescott",
-    "position": "QB",
-    "team": "DAL",
-    "adp": 39.83,
-    "drafts": 6,
-    "minPick": 16,
-    "maxPick": 72
-  },
-  {
     "id": "15256",
     "name": "Javonte Williams",
     "position": "RB",
@@ -347,6 +337,16 @@
     "adp": 39.83,
     "drafts": 6,
     "minPick": 10,
+    "maxPick": 72
+  },
+  {
+    "id": "12620",
+    "name": "Dak Prescott",
+    "position": "QB",
+    "team": "DAL",
+    "adp": 39.83,
+    "drafts": 6,
+    "minPick": 16,
     "maxPick": 72
   },
   {
@@ -868,5 +868,15 @@
     "drafts": 5,
     "minPick": 81,
     "maxPick": 209
+  },
+  {
+    "id": "15721",
+    "name": "Rachaad White",
+    "position": "RB",
+    "team": "WAS",
+    "adp": 169.2,
+    "drafts": 5,
+    "minPick": 69,
+    "maxPick": 236
   }
 ]
