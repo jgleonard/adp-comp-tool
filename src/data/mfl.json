@@ -100,16 +100,6 @@
     "maxPick": 31
   },
   {
-    "id": "15794",
-    "name": "Trey McBride",
-    "position": "TE",
-    "team": "ARI",
-    "adp": 21,
-    "drafts": 5,
-    "minPick": 14,
-    "maxPick": 34
-  },
-  {
     "id": "15711",
     "name": "Kenneth Walker III",
     "position": "RB",
@@ -118,6 +108,16 @@
     "drafts": 5,
     "minPick": 8,
     "maxPick": 27
+  },
+  {
+    "id": "15794",
+    "name": "Trey McBride",
+    "position": "TE",
+    "team": "ARI",
+    "adp": 21,
+    "drafts": 5,
+    "minPick": 14,
+    "maxPick": 34
   },
   {
     "id": "15751",
@@ -480,16 +480,6 @@
     "maxPick": 134
   },
   {
-    "id": "16593",
-    "name": "Blake Corum",
-    "position": "RB",
-    "team": "LAR",
-    "adp": 74,
-    "drafts": 5,
-    "minPick": 49,
-    "maxPick": 136
-  },
-  {
     "id": "17103",
     "name": "Harold Fannin",
     "position": "TE",
@@ -498,6 +488,16 @@
     "drafts": 5,
     "minPick": 55,
     "maxPick": 114
+  },
+  {
+    "id": "16593",
+    "name": "Blake Corum",
+    "position": "RB",
+    "team": "LAR",
+    "adp": 74,
+    "drafts": 5,
+    "minPick": 49,
+    "maxPick": 136
   },
   {
     "id": "16616",
@@ -510,16 +510,6 @@
     "maxPick": 111
   },
   {
-    "id": "16809",
-    "name": "Jalen Coker",
-    "position": "WR",
-    "team": "CAR",
-    "adp": 76,
-    "drafts": 5,
-    "minPick": 61,
-    "maxPick": 88
-  },
-  {
     "id": "15798",
     "name": "Isaiah Likely",
     "position": "TE",
@@ -528,6 +518,16 @@
     "drafts": 5,
     "minPick": 48,
     "maxPick": 101
+  },
+  {
+    "id": "16809",
+    "name": "Jalen Coker",
+    "position": "WR",
+    "team": "CAR",
+    "adp": 76,
+    "drafts": 5,
+    "minPick": 61,
+    "maxPick": 88
   },
   {
     "id": "16214",

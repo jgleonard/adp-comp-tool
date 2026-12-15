@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T03:24:56.980Z",
+  "lastUpdated": "2026-12-15T09:37:24.120Z",
   "players": [
     {
       "id": "9221",
@@ -1710,6 +1710,21 @@
       "bestAdp": 162.6,
       "worstAdp": 280,
       "adpSpread": 117.4
+    },
+    {
+      "id": "13414",
+      "name": "Kaelon Black",
+      "position": "RB",
+      "team": "SF",
+      "adp": {
+        "sleeper": 174.7,
+        "mfl": null,
+        "espn": 269
+      },
+      "medianAdp": 222,
+      "bestAdp": 174.7,
+      "worstAdp": 269,
+      "adpSpread": 94.30000000000001
     },
     {
       "id": "9228",
@@ -4457,21 +4472,6 @@
       "adpSpread": null
     },
     {
-      "id": "4683",
-      "name": "Aaron Bailey",
-      "position": "QB",
-      "team": "BAL",
-      "adp": {
-        "sleeper": 680.3,
-        "mfl": null,
-        "espn": null
-      },
-      "medianAdp": null,
-      "bestAdp": 680.3,
-      "worstAdp": 680.3,
-      "adpSpread": null
-    },
-    {
       "id": "4026",
       "name": "DeShone Kizer",
       "position": "QB",
@@ -6389,21 +6389,6 @@
       "medianAdp": null,
       "bestAdp": 265,
       "worstAdp": 265,
-      "adpSpread": null
-    },
-    {
-      "id": "rb_kaelon_black",
-      "name": "Kaelon Black",
-      "position": "RB",
-      "team": "SF",
-      "adp": {
-        "sleeper": null,
-        "mfl": null,
-        "espn": 269
-      },
-      "medianAdp": null,
-      "bestAdp": 269,
-      "worstAdp": 269,
       "adpSpread": null
     },
     {
